@@ -7,6 +7,7 @@ import {
   section,
   buildDailyMarkdown,
   updateReadme,
+  isNsfwRepo,
 } from "./trending.mjs";
 
 let passed = 0;
@@ -56,6 +57,34 @@ const readme = "# Title\n\n<!-- TRENDING:START -->\n## Today (old)\n\n_No data y
 const updated = updateReadme(readme, "2026-12-02", [repo]);
 check("updateReadme replaces block", updated.includes("## Today (2026-12-02)") && updated.includes("octocat/Hello-World") && !updated.includes("## Today (old)"), updated.slice(0, 200));
 check("updateReadme appends when no markers", updateReadme("# Hi\n", "2026-12-02", [repo]).includes("<!-- TRENDING:START -->"));
+
+// NSFW filter — the two real repos that topped 2026-12-02 must be excluded,
+// clean repos must pass, and rendering must drop them too.
+const nsfw1 = {
+  full_name: "paipiange/uncensored-nsfw-ai-zh",
+  html_url: "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+  description: "NSFW AI image tools, 18+",
+  language: "HTML",
+  stars: 723,
+};
+const nsfw2 = {
+  full_name: "aasejacobsen56168/papaya-nsfw-llm",
+  html_url: "https://github.com/aasejacobsen56168/papaya-nsfw-llm",
+  description: "Papaya 1.0 NSFW LLM API",
+  language: null,
+  stars: 154,
+};
+check("isNsfwRepo flags uncensored-nsfw repo", isNsfwRepo(nsfw1));
+check("isNsfwRepo flags nsfw-llm repo", isNsfwRepo(nsfw2));
+check("isNsfwRepo passes a clean repo", !isNsfwRepo(repo));
+check(
+  "buildDailyMarkdown drops NSFW repos",
+  !buildDailyMarkdown("2026-12-02", [nsfw1, repo], []).includes("uncensored-nsfw-ai-zh"),
+);
+check(
+  "updateReadme drops NSFW repos",
+  !updateReadme(readme, "2026-12-02", [nsfw1, nsfw2, repo]).includes("nsfw"),
+);
 
 console.log(`\n${passed} passed, ${failed} failed.`);
 if (failed) process.exit(1);
