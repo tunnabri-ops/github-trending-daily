@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-02)
+## Today (2026-12-03)
 
-1. [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) — ⭐ 723 (HTML)
-2. [SandBar-developer/VIctory-SandBar](https://github.com/SandBar-developer/VIctory-SandBar) — ⭐ 221 (Rust)
-3. [BrakemanCutters10/OBS-Studio-Windows-Portable](https://github.com/BrakemanCutters10/OBS-Studio-Windows-Portable) — ⭐ 199
-4. [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) — ⭐ 192 (C++)
-5. [theNetworkChuck/the-burrow](https://github.com/theNetworkChuck/the-burrow) — ⭐ 184 (TypeScript)
-6. [RyouDYFZ/RecognizeMe](https://github.com/RyouDYFZ/RecognizeMe) — ⭐ 183 (Swift)
-7. [paoloanzn/ane-native](https://github.com/paoloanzn/ane-native) — ⭐ 169 (C++)
-8. [aasejacobsen56168/papaya-nsfw-llm](https://github.com/aasejacobsen56168/papaya-nsfw-llm) — ⭐ 154
-9. [tsssgoofy/lowtide-vi](https://github.com/tsssgoofy/lowtide-vi) — ⭐ 145 (C++)
-10. [rohamrajabzadeh/raspberry-vpn](https://github.com/rohamrajabzadeh/raspberry-vpn) — ⭐ 142 (Go)
+1. [wrong-nebula/forma](https://github.com/wrong-nebula/forma) — ⭐ 3247 (Rust)
+2. [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) — ⭐ 1800 (C++)
+3. [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) — ⭐ 301 (JavaScript)
+4. [TeacherPinpoint/LocalSend](https://github.com/TeacherPinpoint/LocalSend) — ⭐ 216
+5. [ObsidianPacker/Stirling-PDF](https://github.com/ObsidianPacker/Stirling-PDF) — ⭐ 215
+6. [cementostrichsport/Optimizer](https://github.com/cementostrichsport/Optimizer) — ⭐ 214
+7. [PrivateInverter/ComfyUI](https://github.com/PrivateInverter/ComfyUI) — ⭐ 214
+8. [SwimmerLadle/TranslucentTB](https://github.com/SwimmerLadle/TranslucentTB) — ⭐ 214
+9. [Yottaflatrack/ExplorerPatcher](https://github.com/Yottaflatrack/ExplorerPatcher) — ⭐ 214
+10. [shellleechsalvage/Vencord](https://github.com/shellleechsalvage/Vencord) — ⭐ 214
 
 <!-- TRENDING:END -->
 
@@ -33,6 +33,7 @@ One file per day under [`data/`](data/) — the full list, with stars, language,
 - GitHub has **no official trending API**, so "trending" here means *most-starred new repos* from the Search API — not the same list as github.com/trending, which also weighs stars gained by older repos.
 - Unauthenticated Search API allows 10 requests/minute; this script makes 6, spaced 7 seconds apart.
 - Dates are in UTC; the daily run is 02:00 UTC (08:00 Dhaka).
+- A content filter excludes NSFW repositories (name/description match) from every list, so the front page stays shareable; the filter fetches a few extra candidates so each list still fills up.
 
 ## Run it yourself
 
