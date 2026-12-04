@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-03)
+## Today (2026-12-04)
 
-1. [wrong-nebula/forma](https://github.com/wrong-nebula/forma) — ⭐ 3247 (Rust)
-2. [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) — ⭐ 1800 (C++)
-3. [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) — ⭐ 301 (JavaScript)
-4. [TeacherPinpoint/LocalSend](https://github.com/TeacherPinpoint/LocalSend) — ⭐ 216
-5. [ObsidianPacker/Stirling-PDF](https://github.com/ObsidianPacker/Stirling-PDF) — ⭐ 215
-6. [cementostrichsport/Optimizer](https://github.com/cementostrichsport/Optimizer) — ⭐ 214
-7. [PrivateInverter/ComfyUI](https://github.com/PrivateInverter/ComfyUI) — ⭐ 214
-8. [SwimmerLadle/TranslucentTB](https://github.com/SwimmerLadle/TranslucentTB) — ⭐ 214
-9. [Yottaflatrack/ExplorerPatcher](https://github.com/Yottaflatrack/ExplorerPatcher) — ⭐ 214
-10. [shellleechsalvage/Vencord](https://github.com/shellleechsalvage/Vencord) — ⭐ 214
+1. [MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4) — ⭐ 460
+2. [RX-003/g1-multiline-research](https://github.com/RX-003/g1-multiline-research) — ⭐ 437 (Shell)
+3. [GTA-VI-Port-Download/.github](https://github.com/GTA-VI-Port-Download/.github) — ⭐ 400
+4. [AvalancheTurkey/Claude-BugHunter-Lite](https://github.com/AvalancheTurkey/Claude-BugHunter-Lite) — ⭐ 211
+5. [Spymcconnector/hyperframes-studio-plus](https://github.com/Spymcconnector/hyperframes-studio-plus) — ⭐ 211
+6. [scarletdonorhovel/kiri-agent-extended](https://github.com/scarletdonorhovel/kiri-agent-extended) — ⭐ 211
+7. [ForceCarpenterHearth/freellmapi-hub](https://github.com/ForceCarpenterHearth/freellmapi-hub) — ⭐ 211
+8. [sunlegendtape/claude-mem-plus](https://github.com/sunlegendtape/claude-mem-plus) — ⭐ 211
+9. [CityChampionBoutique/orca-community](https://github.com/CityChampionBoutique/orca-community) — ⭐ 211
+10. [brickpigeonport/LocalSend-Connect](https://github.com/brickpigeonport/LocalSend-Connect) — ⭐ 211
 
 <!-- TRENDING:END -->
 
