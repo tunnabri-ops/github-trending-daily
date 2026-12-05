@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-04)
+## Today (2026-12-05)
 
-1. [MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4) — ⭐ 460
-2. [RX-003/g1-multiline-research](https://github.com/RX-003/g1-multiline-research) — ⭐ 437 (Shell)
-3. [GTA-VI-Port-Download/.github](https://github.com/GTA-VI-Port-Download/.github) — ⭐ 400
-4. [AvalancheTurkey/Claude-BugHunter-Lite](https://github.com/AvalancheTurkey/Claude-BugHunter-Lite) — ⭐ 211
-5. [Spymcconnector/hyperframes-studio-plus](https://github.com/Spymcconnector/hyperframes-studio-plus) — ⭐ 211
-6. [scarletdonorhovel/kiri-agent-extended](https://github.com/scarletdonorhovel/kiri-agent-extended) — ⭐ 211
-7. [ForceCarpenterHearth/freellmapi-hub](https://github.com/ForceCarpenterHearth/freellmapi-hub) — ⭐ 211
-8. [sunlegendtape/claude-mem-plus](https://github.com/sunlegendtape/claude-mem-plus) — ⭐ 211
-9. [CityChampionBoutique/orca-community](https://github.com/CityChampionBoutique/orca-community) — ⭐ 211
-10. [brickpigeonport/LocalSend-Connect](https://github.com/brickpigeonport/LocalSend-Connect) — ⭐ 211
+1. [rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api) — ⭐ 399
+2. [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) — ⭐ 392
+3. [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) — ⭐ 351 (Rust)
+4. [xikhar/pixelcore](https://github.com/xikhar/pixelcore) — ⭐ 279 (JavaScript)
+5. [NinjaStation/phonebox-pro](https://github.com/NinjaStation/phonebox-pro) — ⭐ 214
+6. [ForceCarpenterHearth/freellmapi-hub](https://github.com/ForceCarpenterHearth/freellmapi-hub) — ⭐ 213
+7. [Spymcconnector/hyperframes-studio-plus](https://github.com/Spymcconnector/hyperframes-studio-plus) — ⭐ 211
+8. [AvalancheTurkey/Claude-BugHunter-Lite](https://github.com/AvalancheTurkey/Claude-BugHunter-Lite) — ⭐ 210
+9. [scarletdonorhovel/kiri-agent-extended](https://github.com/scarletdonorhovel/kiri-agent-extended) — ⭐ 210
+10. [GTA-Vl-Port-PC/.github](https://github.com/GTA-Vl-Port-PC/.github) — ⭐ 210
 
 <!-- TRENDING:END -->
 
