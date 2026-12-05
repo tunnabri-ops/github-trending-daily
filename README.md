@@ -5,15 +5,15 @@ A daily archive of GitHub's most-starred **new** repositories — updated automa
 <!-- TRENDING:START -->
 ## Today (2026-12-05)
 
-1. [rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api) — ⭐ 399
-2. [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) — ⭐ 392
-3. [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) — ⭐ 351 (Rust)
-4. [xikhar/pixelcore](https://github.com/xikhar/pixelcore) — ⭐ 279 (JavaScript)
-5. [NinjaStation/phonebox-pro](https://github.com/NinjaStation/phonebox-pro) — ⭐ 214
-6. [ForceCarpenterHearth/freellmapi-hub](https://github.com/ForceCarpenterHearth/freellmapi-hub) — ⭐ 213
-7. [Spymcconnector/hyperframes-studio-plus](https://github.com/Spymcconnector/hyperframes-studio-plus) — ⭐ 211
-8. [AvalancheTurkey/Claude-BugHunter-Lite](https://github.com/AvalancheTurkey/Claude-BugHunter-Lite) — ⭐ 210
-9. [scarletdonorhovel/kiri-agent-extended](https://github.com/scarletdonorhovel/kiri-agent-extended) — ⭐ 210
+1. [rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api) — ⭐ 544
+2. [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) — ⭐ 541
+3. [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) — ⭐ 421 (Rust)
+4. [naziraseraezra/Gta6-port](https://github.com/naziraseraezra/Gta6-port) — ⭐ 320
+5. [xikhar/pixelcore](https://github.com/xikhar/pixelcore) — ⭐ 320 (JavaScript)
+6. [viante-ai/free-face-recognition](https://github.com/viante-ai/free-face-recognition) — ⭐ 263 (Python)
+7. [NinjaStation/phonebox-pro](https://github.com/NinjaStation/phonebox-pro) — ⭐ 213
+8. [ForceCarpenterHearth/freellmapi-hub](https://github.com/ForceCarpenterHearth/freellmapi-hub) — ⭐ 212
+9. [Spymcconnector/hyperframes-studio-plus](https://github.com/Spymcconnector/hyperframes-studio-plus) — ⭐ 211
 10. [GTA-Vl-Port-PC/.github](https://github.com/GTA-Vl-Port-PC/.github) — ⭐ 210
 
 <!-- TRENDING:END -->
