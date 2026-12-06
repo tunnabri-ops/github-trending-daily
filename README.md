@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-05)
+## Today (2026-12-06)
 
-1. [rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api) — ⭐ 544
-2. [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) — ⭐ 541
-3. [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) — ⭐ 421 (Rust)
-4. [naziraseraezra/Gta6-port](https://github.com/naziraseraezra/Gta6-port) — ⭐ 320
-5. [xikhar/pixelcore](https://github.com/xikhar/pixelcore) — ⭐ 320 (JavaScript)
-6. [viante-ai/free-face-recognition](https://github.com/viante-ai/free-face-recognition) — ⭐ 263 (Python)
-7. [NinjaStation/phonebox-pro](https://github.com/NinjaStation/phonebox-pro) — ⭐ 213
-8. [ForceCarpenterHearth/freellmapi-hub](https://github.com/ForceCarpenterHearth/freellmapi-hub) — ⭐ 212
-9. [Spymcconnector/hyperframes-studio-plus](https://github.com/Spymcconnector/hyperframes-studio-plus) — ⭐ 211
-10. [GTA-Vl-Port-PC/.github](https://github.com/GTA-Vl-Port-PC/.github) — ⭐ 210
+1. [gamingwithhomie/larp](https://github.com/gamingwithhomie/larp) — ⭐ 2336 (HLSL)
+2. [vercel-labs/tui](https://github.com/vercel-labs/tui) — ⭐ 357 (TypeScript)
+3. [naziraseraezra/Gta6-port](https://github.com/naziraseraezra/Gta6-port) — ⭐ 320
+4. [nazribenla/jastxmarket](https://github.com/nazribenla/jastxmarket) — ⭐ 203 (TypeScript)
+5. [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin) — ⭐ 189 (TypeScript)
+6. [Oiltheexemplify/ai-crypto-signals](https://github.com/Oiltheexemplify/ai-crypto-signals) — ⭐ 180
+7. [Onyxoacolander/ai-image-upscaler](https://github.com/Onyxoacolander/ai-image-upscaler) — ⭐ 179
+8. [classinspectorseam/mt5-gold-scalper-ea](https://github.com/classinspectorseam/mt5-gold-scalper-ea) — ⭐ 178
+9. [Naturalaireckon36/kaspa-gpu-miner](https://github.com/Naturalaireckon36/kaspa-gpu-miner) — ⭐ 178
+10. [DiamondGrackle/crypto-arbitrage-scanner](https://github.com/DiamondGrackle/crypto-arbitrage-scanner) — ⭐ 177
 
 <!-- TRENDING:END -->
 
