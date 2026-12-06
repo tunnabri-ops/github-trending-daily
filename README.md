@@ -5,16 +5,16 @@ A daily archive of GitHub's most-starred **new** repositories — updated automa
 <!-- TRENDING:START -->
 ## Today (2026-12-06)
 
-1. [gamingwithhomie/larp](https://github.com/gamingwithhomie/larp) — ⭐ 2336 (HLSL)
-2. [vercel-labs/tui](https://github.com/vercel-labs/tui) — ⭐ 357 (TypeScript)
-3. [naziraseraezra/Gta6-port](https://github.com/naziraseraezra/Gta6-port) — ⭐ 320
-4. [nazribenla/jastxmarket](https://github.com/nazribenla/jastxmarket) — ⭐ 203 (TypeScript)
-5. [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin) — ⭐ 189 (TypeScript)
-6. [Oiltheexemplify/ai-crypto-signals](https://github.com/Oiltheexemplify/ai-crypto-signals) — ⭐ 180
-7. [Onyxoacolander/ai-image-upscaler](https://github.com/Onyxoacolander/ai-image-upscaler) — ⭐ 179
-8. [classinspectorseam/mt5-gold-scalper-ea](https://github.com/classinspectorseam/mt5-gold-scalper-ea) — ⭐ 178
-9. [Naturalaireckon36/kaspa-gpu-miner](https://github.com/Naturalaireckon36/kaspa-gpu-miner) — ⭐ 178
-10. [DiamondGrackle/crypto-arbitrage-scanner](https://github.com/DiamondGrackle/crypto-arbitrage-scanner) — ⭐ 177
+1. [gamingwithhomie/larp](https://github.com/gamingwithhomie/larp) — ⭐ 3467 (HLSL)
+2. [vercel-labs/tui](https://github.com/vercel-labs/tui) — ⭐ 410 (TypeScript)
+3. [coytx/gora](https://github.com/coytx/gora) — ⭐ 401 (TypeScript)
+4. [naziraseraezra/Gta6-port](https://github.com/naziraseraezra/Gta6-port) — ⭐ 320
+5. [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin) — ⭐ 308 (TypeScript)
+6. [PIE-xu/WCDuoGlass](https://github.com/PIE-xu/WCDuoGlass) — ⭐ 220 (Objective-C)
+7. [nazribenla/jastxmarket](https://github.com/nazribenla/jastxmarket) — ⭐ 218 (TypeScript)
+8. [Oiltheexemplify/ai-crypto-signals](https://github.com/Oiltheexemplify/ai-crypto-signals) — ⭐ 180
+9. [Onyxoacolander/ai-image-upscaler](https://github.com/Onyxoacolander/ai-image-upscaler) — ⭐ 179
+10. [DiamondGrackle/crypto-arbitrage-scanner](https://github.com/DiamondGrackle/crypto-arbitrage-scanner) — ⭐ 178
 
 <!-- TRENDING:END -->
 
