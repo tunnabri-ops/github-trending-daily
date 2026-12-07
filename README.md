@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-06)
+## Today (2026-12-07)
 
-1. [gamingwithhomie/larp](https://github.com/gamingwithhomie/larp) — ⭐ 3467 (HLSL)
-2. [vercel-labs/tui](https://github.com/vercel-labs/tui) — ⭐ 410 (TypeScript)
-3. [coytx/gora](https://github.com/coytx/gora) — ⭐ 401 (TypeScript)
-4. [naziraseraezra/Gta6-port](https://github.com/naziraseraezra/Gta6-port) — ⭐ 320
-5. [BilibiliSponsorBlock/plugin](https://github.com/BilibiliSponsorBlock/plugin) — ⭐ 308 (TypeScript)
-6. [PIE-xu/WCDuoGlass](https://github.com/PIE-xu/WCDuoGlass) — ⭐ 220 (Objective-C)
-7. [nazribenla/jastxmarket](https://github.com/nazribenla/jastxmarket) — ⭐ 218 (TypeScript)
-8. [Oiltheexemplify/ai-crypto-signals](https://github.com/Oiltheexemplify/ai-crypto-signals) — ⭐ 180
-9. [Onyxoacolander/ai-image-upscaler](https://github.com/Onyxoacolander/ai-image-upscaler) — ⭐ 179
-10. [DiamondGrackle/crypto-arbitrage-scanner](https://github.com/DiamondGrackle/crypto-arbitrage-scanner) — ⭐ 178
+1. [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — ⭐ 1540 (JavaScript)
+2. [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) — ⭐ 744 (PowerShell)
+3. [huami1314/WCLab](https://github.com/huami1314/WCLab) — ⭐ 219 (Swift)
+4. [d3xvn/pawn](https://github.com/d3xvn/pawn) — ⭐ 187 (Python)
+5. [Aditya1404Sal/wasmdroid](https://github.com/Aditya1404Sal/wasmdroid) — ⭐ 142 (JavaScript)
+6. [DelusionalWizard/DelusionFix](https://github.com/DelusionalWizard/DelusionFix) — ⭐ 134 (HLSL)
+7. [kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver](https://github.com/kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver) — ⭐ 127 (C++)
+8. [Eas00000n/persona-loop](https://github.com/Eas00000n/persona-loop) — ⭐ 124 (Python)
+9. [sustawsenttechnologies/.code](https://github.com/sustawsenttechnologies/.code) — ⭐ 122 (C#)
+10. [SatMiner/satminer](https://github.com/SatMiner/satminer) — ⭐ 116 (JavaScript)
 
 <!-- TRENDING:END -->
 
