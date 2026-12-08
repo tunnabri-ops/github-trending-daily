@@ -5,16 +5,16 @@ A daily archive of GitHub's most-starred **new** repositories — updated automa
 <!-- TRENDING:START -->
 ## Today (2026-12-08)
 
-1. [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) — ⭐ 509
-2. [sai2fast/zword](https://github.com/sai2fast/zword) — ⭐ 498 (Rust)
-3. [peroroti1973/biomewright](https://github.com/peroroti1973/biomewright) — ⭐ 362
-4. [bigedpauprof1983/commonvault](https://github.com/bigedpauprof1983/commonvault) — ⭐ 359
-5. [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender) — ⭐ 359
-6. [righrasliastif1987/quadsmith](https://github.com/righrasliastif1987/quadsmith) — ⭐ 350
-7. [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) — ⭐ 346 (Python)
-8. [LoreanXavier/WinCompositorGuard](https://github.com/LoreanXavier/WinCompositorGuard) — ⭐ 308 (C++)
-9. [VoiceStudio-Labs/VoiceStudio](https://github.com/VoiceStudio-Labs/VoiceStudio) — ⭐ 288 (Python)
-10. [veristack-ai/id-document-verification-api-python](https://github.com/veristack-ai/id-document-verification-api-python) — ⭐ 242 (JavaScript)
+1. [sai2fast/zword](https://github.com/sai2fast/zword) — ⭐ 852 (Rust)
+2. [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) — ⭐ 719
+3. [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) — ⭐ 617 (Python)
+4. [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender) — ⭐ 575
+5. [righrasliastif1987/quadsmith](https://github.com/righrasliastif1987/quadsmith) — ⭐ 572
+6. [peroroti1973/biomewright](https://github.com/peroroti1973/biomewright) — ⭐ 573
+7. [bigedpauprof1983/commonvault](https://github.com/bigedpauprof1983/commonvault) — ⭐ 567
+8. [endpoint527/cs2-external-cheat](https://github.com/endpoint527/cs2-external-cheat) — ⭐ 492 (C++)
+9. [VoiceStudio-Labs/VoiceStudio](https://github.com/VoiceStudio-Labs/VoiceStudio) — ⭐ 379 (Python)
+10. [LoreanXavier/WinCompositorGuard](https://github.com/LoreanXavier/WinCompositorGuard) — ⭐ 374 (C++)
 
 <!-- TRENDING:END -->
 
