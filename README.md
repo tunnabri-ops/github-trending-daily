@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-07)
+## Today (2026-12-08)
 
-1. [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) — ⭐ 1540 (JavaScript)
-2. [atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows) — ⭐ 744 (PowerShell)
-3. [huami1314/WCLab](https://github.com/huami1314/WCLab) — ⭐ 219 (Swift)
-4. [d3xvn/pawn](https://github.com/d3xvn/pawn) — ⭐ 187 (Python)
-5. [Aditya1404Sal/wasmdroid](https://github.com/Aditya1404Sal/wasmdroid) — ⭐ 142 (JavaScript)
-6. [DelusionalWizard/DelusionFix](https://github.com/DelusionalWizard/DelusionFix) — ⭐ 134 (HLSL)
-7. [kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver](https://github.com/kiyo2010/Fujitsu-Kozuchi-PHOTON-Rebuilt-Ver) — ⭐ 127 (C++)
-8. [Eas00000n/persona-loop](https://github.com/Eas00000n/persona-loop) — ⭐ 124 (Python)
-9. [sustawsenttechnologies/.code](https://github.com/sustawsenttechnologies/.code) — ⭐ 122 (C#)
-10. [SatMiner/satminer](https://github.com/SatMiner/satminer) — ⭐ 116 (JavaScript)
+1. [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) — ⭐ 509
+2. [sai2fast/zword](https://github.com/sai2fast/zword) — ⭐ 498 (Rust)
+3. [peroroti1973/biomewright](https://github.com/peroroti1973/biomewright) — ⭐ 362
+4. [bigedpauprof1983/commonvault](https://github.com/bigedpauprof1983/commonvault) — ⭐ 359
+5. [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender) — ⭐ 359
+6. [righrasliastif1987/quadsmith](https://github.com/righrasliastif1987/quadsmith) — ⭐ 350
+7. [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) — ⭐ 346 (Python)
+8. [LoreanXavier/WinCompositorGuard](https://github.com/LoreanXavier/WinCompositorGuard) — ⭐ 308 (C++)
+9. [VoiceStudio-Labs/VoiceStudio](https://github.com/VoiceStudio-Labs/VoiceStudio) — ⭐ 288 (Python)
+10. [veristack-ai/id-document-verification-api-python](https://github.com/veristack-ai/id-document-verification-api-python) — ⭐ 242 (JavaScript)
 
 <!-- TRENDING:END -->
 
