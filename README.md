@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-08)
+## Today (2026-12-09)
 
-1. [sai2fast/zword](https://github.com/sai2fast/zword) — ⭐ 852 (Rust)
-2. [liebridunin1973/meshmuse](https://github.com/liebridunin1973/meshmuse) — ⭐ 719
-3. [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) — ⭐ 617 (Python)
-4. [onuncapca1973/patchmind-free-api-for-blender](https://github.com/onuncapca1973/patchmind-free-api-for-blender) — ⭐ 575
-5. [righrasliastif1987/quadsmith](https://github.com/righrasliastif1987/quadsmith) — ⭐ 572
-6. [peroroti1973/biomewright](https://github.com/peroroti1973/biomewright) — ⭐ 573
-7. [bigedpauprof1983/commonvault](https://github.com/bigedpauprof1983/commonvault) — ⭐ 567
-8. [endpoint527/cs2-external-cheat](https://github.com/endpoint527/cs2-external-cheat) — ⭐ 492 (C++)
-9. [VoiceStudio-Labs/VoiceStudio](https://github.com/VoiceStudio-Labs/VoiceStudio) — ⭐ 379 (Python)
-10. [LoreanXavier/WinCompositorGuard](https://github.com/LoreanXavier/WinCompositorGuard) — ⭐ 374 (C++)
+1. [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) — ⭐ 924 (Python)
+2. [bunnymarcus/nano-banana-3-api](https://github.com/bunnymarcus/nano-banana-3-api) — ⭐ 699 (Python)
+3. [veristack-ai/face-recognition-api-javascript](https://github.com/veristack-ai/face-recognition-api-javascript) — ⭐ 244 (JavaScript)
+4. [veristack-ai/id-document-verification-api-javascript](https://github.com/veristack-ai/id-document-verification-api-javascript) — ⭐ 242 (JavaScript)
+5. [veristack-ai/id-document-verification-api-python](https://github.com/veristack-ai/id-document-verification-api-python) — ⭐ 241 (Python)
+6. [veristack-ai/face-recognition-api-python](https://github.com/veristack-ai/face-recognition-api-python) — ⭐ 241 (Python)
+7. [veristack-ai/synthetic-test-documents-api-python](https://github.com/veristack-ai/synthetic-test-documents-api-python) — ⭐ 241 (JavaScript)
+8. [veristack-ai/synthetic-test-documents-api-javascript](https://github.com/veristack-ai/synthetic-test-documents-api-javascript) — ⭐ 241 (JavaScript)
+9. [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) — ⭐ 231 (Rust)
+10. [weightspacelabs/theta](https://github.com/weightspacelabs/theta) — ⭐ 157 (Python)
 
 <!-- TRENDING:END -->
 
