@@ -5,16 +5,16 @@ A daily archive of GitHub's most-starred **new** repositories — updated automa
 <!-- TRENDING:START -->
 ## Today (2026-12-09)
 
-1. [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) — ⭐ 924 (Python)
-2. [bunnymarcus/nano-banana-3-api](https://github.com/bunnymarcus/nano-banana-3-api) — ⭐ 699 (Python)
-3. [veristack-ai/face-recognition-api-javascript](https://github.com/veristack-ai/face-recognition-api-javascript) — ⭐ 244 (JavaScript)
-4. [veristack-ai/id-document-verification-api-javascript](https://github.com/veristack-ai/id-document-verification-api-javascript) — ⭐ 242 (JavaScript)
-5. [veristack-ai/id-document-verification-api-python](https://github.com/veristack-ai/id-document-verification-api-python) — ⭐ 241 (Python)
-6. [veristack-ai/face-recognition-api-python](https://github.com/veristack-ai/face-recognition-api-python) — ⭐ 241 (Python)
-7. [veristack-ai/synthetic-test-documents-api-python](https://github.com/veristack-ai/synthetic-test-documents-api-python) — ⭐ 241 (JavaScript)
-8. [veristack-ai/synthetic-test-documents-api-javascript](https://github.com/veristack-ai/synthetic-test-documents-api-javascript) — ⭐ 241 (JavaScript)
-9. [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) — ⭐ 231 (Rust)
-10. [weightspacelabs/theta](https://github.com/weightspacelabs/theta) — ⭐ 157 (Python)
+1. [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) — ⭐ 2748 (Python)
+2. [bunnymarcus/nano-banana-3-api](https://github.com/bunnymarcus/nano-banana-3-api) — ⭐ 799 (Python)
+3. [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) — ⭐ 423 (Rust)
+4. [tiann/iDroid](https://github.com/tiann/iDroid) — ⭐ 353 (C++)
+5. [weightspacelabs/theta](https://github.com/weightspacelabs/theta) — ⭐ 292 (Python)
+6. [veristack-ai/face-recognition-api-javascript](https://github.com/veristack-ai/face-recognition-api-javascript) — ⭐ 243 (JavaScript)
+7. [veristack-ai/id-document-verification-api-javascript](https://github.com/veristack-ai/id-document-verification-api-javascript) — ⭐ 241 (JavaScript)
+8. [veristack-ai/id-document-verification-api-python](https://github.com/veristack-ai/id-document-verification-api-python) — ⭐ 240 (Python)
+9. [veristack-ai/face-recognition-api-python](https://github.com/veristack-ai/face-recognition-api-python) — ⭐ 240 (Python)
+10. [veristack-ai/synthetic-test-documents-api-javascript](https://github.com/veristack-ai/synthetic-test-documents-api-javascript) — ⭐ 240 (JavaScript)
 
 <!-- TRENDING:END -->
 
