@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-09)
+## Today (2026-12-10)
 
-1. [RitOnchain/awesome-claude-trading](https://github.com/RitOnchain/awesome-claude-trading) — ⭐ 2748 (Python)
-2. [bunnymarcus/nano-banana-3-api](https://github.com/bunnymarcus/nano-banana-3-api) — ⭐ 799 (Python)
-3. [erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken) — ⭐ 423 (Rust)
-4. [tiann/iDroid](https://github.com/tiann/iDroid) — ⭐ 353 (C++)
-5. [weightspacelabs/theta](https://github.com/weightspacelabs/theta) — ⭐ 292 (Python)
-6. [veristack-ai/face-recognition-api-javascript](https://github.com/veristack-ai/face-recognition-api-javascript) — ⭐ 243 (JavaScript)
-7. [veristack-ai/id-document-verification-api-javascript](https://github.com/veristack-ai/id-document-verification-api-javascript) — ⭐ 241 (JavaScript)
-8. [veristack-ai/id-document-verification-api-python](https://github.com/veristack-ai/id-document-verification-api-python) — ⭐ 240 (Python)
-9. [veristack-ai/face-recognition-api-python](https://github.com/veristack-ai/face-recognition-api-python) — ⭐ 240 (Python)
-10. [veristack-ai/synthetic-test-documents-api-javascript](https://github.com/veristack-ai/synthetic-test-documents-api-javascript) — ⭐ 240 (JavaScript)
+1. [tiann/iDroid](https://github.com/tiann/iDroid) — ⭐ 1731 (C++)
+2. [BladesmithNote/DolphinPro](https://github.com/BladesmithNote/DolphinPro) — ⭐ 595
+3. [fiendpelicanmarch/OllamaDesktop](https://github.com/fiendpelicanmarch/OllamaDesktop) — ⭐ 592
+4. [RapidMartinRenew/XMRigEnhanced](https://github.com/RapidMartinRenew/XMRigEnhanced) — ⭐ 589
+5. [RollerWarehouse/YuzuEnhanced](https://github.com/RollerWarehouse/YuzuEnhanced) — ⭐ 588
+6. [swarmbaserecord93/FreqtradeEnhanced](https://github.com/swarmbaserecord93/FreqtradeEnhanced) — ⭐ 587
+7. [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) — ⭐ 512 (TypeScript)
+8. [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain) — ⭐ 416 (Jupyter Notebook)
+9. [FaceOnLive/Face-Recognition-SDK-ReactNative](https://github.com/FaceOnLive/Face-Recognition-SDK-ReactNative) — ⭐ 258 (TypeScript)
+10. [FaceOnLive/Face-Liveness-Detection-SDK-Windows](https://github.com/FaceOnLive/Face-Liveness-Detection-SDK-Windows) — ⭐ 258 (Python)
 
 <!-- TRENDING:END -->
 
