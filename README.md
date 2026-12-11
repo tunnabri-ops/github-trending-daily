@@ -5,16 +5,16 @@ A daily archive of GitHub's most-starred **new** repositories — updated automa
 <!-- TRENDING:START -->
 ## Today (2026-12-11)
 
-1. [anomalyco/tear](https://github.com/anomalyco/tear) — ⭐ 836 (TypeScript)
-2. [eltirera1986/tumblewick-sim](https://github.com/eltirera1986/tumblewick-sim) — ⭐ 583
-3. [reutalmodil1979/clayvane-sculpt](https://github.com/reutalmodil1979/clayvane-sculpt) — ⭐ 579
-4. [lipszuperna1977/quadloom-retopo](https://github.com/lipszuperna1977/quadloom-retopo) — ⭐ 577
-5. [rehihyne1982/cowlick-hair](https://github.com/rehihyne1982/cowlick-hair) — ⭐ 576
-6. [orkeveli1976/thicketry-scatter](https://github.com/orkeveli1976/thicketry-scatter) — ⭐ 575
-7. [gnomisunpu1979/dollyard-camera](https://github.com/gnomisunpu1979/dollyard-camera) — ⭐ 570
-8. [ampdonortrolley/antimicrox-Enhanced](https://github.com/ampdonortrolley/antimicrox-Enhanced) — ⭐ 477
-9. [Archmorattle/ExplorerPatcher-Enhanced](https://github.com/Archmorattle/ExplorerPatcher-Enhanced) — ⭐ 476
-10. [ActivistHide/BorderlessGaming-Enhanced](https://github.com/ActivistHide/BorderlessGaming-Enhanced) — ⭐ 475
+1. [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) — ⭐ 1722 (Python)
+2. [anomalyco/tear](https://github.com/anomalyco/tear) — ⭐ 1408 (TypeScript)
+3. [ampdonortrolley/antimicrox-Enhanced](https://github.com/ampdonortrolley/antimicrox-Enhanced) — ⭐ 477
+4. [Archmorattle/ExplorerPatcher-Enhanced](https://github.com/Archmorattle/ExplorerPatcher-Enhanced) — ⭐ 476
+5. [ActivistHide/BorderlessGaming-Enhanced](https://github.com/ActivistHide/BorderlessGaming-Enhanced) — ⭐ 475
+6. [AmberVendorRuminate/btcrecover-Enhanced](https://github.com/AmberVendorRuminate/btcrecover-Enhanced) — ⭐ 474
+7. [Archivelyafill/ludusavi-Enhanced](https://github.com/Archivelyafill/ludusavi-Enhanced) — ⭐ 472
+8. [AdmiralForum50/QuickLook-Enhanced](https://github.com/AdmiralForum50/QuickLook-Enhanced) — ⭐ 471
+9. [agentassistantrouter/r2modman-Enhanced](https://github.com/agentassistantrouter/r2modman-Enhanced) — ⭐ 470
+10. [AreaScreenSteal/Optimizer-Enhanced](https://github.com/AreaScreenSteal/Optimizer-Enhanced) — ⭐ 468
 
 <!-- TRENDING:END -->
 
