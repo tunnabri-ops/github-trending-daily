@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-10)
+## Today (2026-12-11)
 
-1. [tiann/iDroid](https://github.com/tiann/iDroid) — ⭐ 4165 (C++)
-2. [51bodila/quant-trading-math](https://github.com/51bodila/quant-trading-math) — ⭐ 2479 (Python)
-3. [Misakago/langcore-live2d-studio](https://github.com/Misakago/langcore-live2d-studio) — ⭐ 1410 (TypeScript)
-4. [facebookresearch/universal-brain](https://github.com/facebookresearch/universal-brain) — ⭐ 1004 (Jupyter Notebook)
-5. [maobao-ai/banana3-25d-parallax](https://github.com/maobao-ai/banana3-25d-parallax) — ⭐ 445 (Python)
-6. [marselnenaj/tachyon](https://github.com/marselnenaj/tachyon) — ⭐ 324 (Rust)
-7. [haskaomni/koma-rig](https://github.com/haskaomni/koma-rig) — ⭐ 319 (TypeScript)
-8. [free-hwid-spoofer-2026/hwid-spoofer-cs2-dota2-rust-valorant-apexlegends-robrun-fortnite-warzone-callofduty-pubg](https://github.com/free-hwid-spoofer-2026/hwid-spoofer-cs2-dota2-rust-valorant-apexlegends-robrun-fortnite-warzone-callofduty-pubg) — ⭐ 293
-9. [glycanprenac1987/dota-2-lanecall-overlay](https://github.com/glycanprenac1987/dota-2-lanecall-overlay) — ⭐ 288
-10. [preswithddragom1987/league-of-legends-queuehawk-tracker](https://github.com/preswithddragom1987/league-of-legends-queuehawk-tracker) — ⭐ 288
+1. [anomalyco/tear](https://github.com/anomalyco/tear) — ⭐ 836 (TypeScript)
+2. [eltirera1986/tumblewick-sim](https://github.com/eltirera1986/tumblewick-sim) — ⭐ 583
+3. [reutalmodil1979/clayvane-sculpt](https://github.com/reutalmodil1979/clayvane-sculpt) — ⭐ 579
+4. [lipszuperna1977/quadloom-retopo](https://github.com/lipszuperna1977/quadloom-retopo) — ⭐ 577
+5. [rehihyne1982/cowlick-hair](https://github.com/rehihyne1982/cowlick-hair) — ⭐ 576
+6. [orkeveli1976/thicketry-scatter](https://github.com/orkeveli1976/thicketry-scatter) — ⭐ 575
+7. [gnomisunpu1979/dollyard-camera](https://github.com/gnomisunpu1979/dollyard-camera) — ⭐ 570
+8. [ampdonortrolley/antimicrox-Enhanced](https://github.com/ampdonortrolley/antimicrox-Enhanced) — ⭐ 477
+9. [Archmorattle/ExplorerPatcher-Enhanced](https://github.com/Archmorattle/ExplorerPatcher-Enhanced) — ⭐ 476
+10. [ActivistHide/BorderlessGaming-Enhanced](https://github.com/ActivistHide/BorderlessGaming-Enhanced) — ⭐ 475
 
 <!-- TRENDING:END -->
 
