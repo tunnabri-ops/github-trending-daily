@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-11)
+## Today (2026-12-12)
 
-1. [RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis) — ⭐ 1722 (Python)
-2. [anomalyco/tear](https://github.com/anomalyco/tear) — ⭐ 1408 (TypeScript)
-3. [ampdonortrolley/antimicrox-Enhanced](https://github.com/ampdonortrolley/antimicrox-Enhanced) — ⭐ 477
-4. [Archmorattle/ExplorerPatcher-Enhanced](https://github.com/Archmorattle/ExplorerPatcher-Enhanced) — ⭐ 476
-5. [ActivistHide/BorderlessGaming-Enhanced](https://github.com/ActivistHide/BorderlessGaming-Enhanced) — ⭐ 475
-6. [AmberVendorRuminate/btcrecover-Enhanced](https://github.com/AmberVendorRuminate/btcrecover-Enhanced) — ⭐ 474
-7. [Archivelyafill/ludusavi-Enhanced](https://github.com/Archivelyafill/ludusavi-Enhanced) — ⭐ 472
-8. [AdmiralForum50/QuickLook-Enhanced](https://github.com/AdmiralForum50/QuickLook-Enhanced) — ⭐ 471
-9. [agentassistantrouter/r2modman-Enhanced](https://github.com/agentassistantrouter/r2modman-Enhanced) — ⭐ 470
-10. [AreaScreenSteal/Optimizer-Enhanced](https://github.com/AreaScreenSteal/Optimizer-Enhanced) — ⭐ 468
+1. [MeshInfiltratorGuide/Lossless-Scaling-Desktop](https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop) — ⭐ 961 (HTML)
+2. [CustodianSpire/Lossless-Scaling-2026](https://github.com/CustodianSpire/Lossless-Scaling-2026) — ⭐ 466
+3. [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) — ⭐ 357 (Python)
+4. [matedor159/almacen-mvp](https://github.com/matedor159/almacen-mvp) — ⭐ 337 (C#)
+5. [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) — ⭐ 229 (Python)
+6. [MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui) — ⭐ 223
+7. [seg6/underlay](https://github.com/seg6/underlay) — ⭐ 125 (Rust)
+8. [maobao-ai/banana3-3d-poster](https://github.com/maobao-ai/banana3-3d-poster) — ⭐ 124 (Python)
+9. [letaidowaht/threads-themes](https://github.com/letaidowaht/threads-themes) — ⭐ 122 (JavaScript)
+10. [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) — ⭐ 97 (C++)
 
 <!-- TRENDING:END -->
 
