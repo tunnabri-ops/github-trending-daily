@@ -5,16 +5,16 @@ A daily archive of GitHub's most-starred **new** repositories — updated automa
 <!-- TRENDING:START -->
 ## Today (2026-12-12)
 
-1. [MeshInfiltratorGuide/Lossless-Scaling-Desktop](https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop) — ⭐ 961 (HTML)
-2. [CustodianSpire/Lossless-Scaling-2026](https://github.com/CustodianSpire/Lossless-Scaling-2026) — ⭐ 466
-3. [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) — ⭐ 357 (Python)
-4. [matedor159/almacen-mvp](https://github.com/matedor159/almacen-mvp) — ⭐ 337 (C#)
-5. [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) — ⭐ 229 (Python)
-6. [MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui) — ⭐ 223
-7. [seg6/underlay](https://github.com/seg6/underlay) — ⭐ 125 (Rust)
-8. [maobao-ai/banana3-3d-poster](https://github.com/maobao-ai/banana3-3d-poster) — ⭐ 124 (Python)
-9. [letaidowaht/threads-themes](https://github.com/letaidowaht/threads-themes) — ⭐ 122 (JavaScript)
-10. [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) — ⭐ 97 (C++)
+1. [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) — ⭐ 1051 (Python)
+2. [MeshInfiltratorGuide/Lossless-Scaling-2026](https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026) — ⭐ 928 (HTML)
+3. [anomalyco/blood](https://github.com/anomalyco/blood) — ⭐ 778
+4. [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) — ⭐ 727 (Python)
+5. [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) — ⭐ 477 (C++)
+6. [matedor159/almacen-mvp](https://github.com/matedor159/almacen-mvp) — ⭐ 344 (C#)
+7. [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) — ⭐ 326 (Python)
+8. [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) — ⭐ 302 (Objective-C)
+9. [lmdk321321/AI-API-Gateway-Rankings](https://github.com/lmdk321321/AI-API-Gateway-Rankings) — ⭐ 275 (HTML)
+10. [MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui) — ⭐ 223
 
 <!-- TRENDING:END -->
 
