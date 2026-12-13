@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-12)
+## Today (2026-12-13)
 
-1. [ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) — ⭐ 1051 (Python)
-2. [MeshInfiltratorGuide/Lossless-Scaling-2026](https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026) — ⭐ 928 (HTML)
-3. [anomalyco/blood](https://github.com/anomalyco/blood) — ⭐ 778
-4. [51bodila/awesome-chatgpt-trading](https://github.com/51bodila/awesome-chatgpt-trading) — ⭐ 727 (Python)
-5. [petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles) — ⭐ 477 (C++)
-6. [matedor159/almacen-mvp](https://github.com/matedor159/almacen-mvp) — ⭐ 344 (C#)
-7. [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) — ⭐ 326 (Python)
-8. [lostfnm/hotd0g](https://github.com/lostfnm/hotd0g) — ⭐ 302 (Objective-C)
-9. [lmdk321321/AI-API-Gateway-Rankings](https://github.com/lmdk321321/AI-API-Gateway-Rankings) — ⭐ 275 (HTML)
-10. [MANMAY01-bug/local-llm-chat-ui](https://github.com/MANMAY01-bug/local-llm-chat-ui) — ⭐ 223
+1. [MeshInfiltratorGuide/Lossless-Scaling-2026](https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026) — ⭐ 1355 (HTML)
+2. [anomalyco/blood](https://github.com/anomalyco/blood) — ⭐ 1150
+3. [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) — ⭐ 484 (Python)
+4. [huami1314/Facet](https://github.com/huami1314/Facet) — ⭐ 333 (Swift)
+5. [Villageuepincers/GTA6-Vice-City-Port-Research](https://github.com/Villageuepincers/GTA6-Vice-City-Port-Research) — ⭐ 216
+6. [UniteArrowChaos/GTA6-Vice-City-PC-Research](https://github.com/UniteArrowChaos/GTA6-Vice-City-PC-Research) — ⭐ 216
+7. [WraithRegentBeam/GTA6-Vice-City-Windows-Research](https://github.com/WraithRegentBeam/GTA6-Vice-City-Windows-Research) — ⭐ 216
+8. [YottaFlamingo/GTA6-Vice-City-Desktop-Research](https://github.com/YottaFlamingo/GTA6-Vice-City-Desktop-Research) — ⭐ 216
+9. [Dgkncn/antigravity-breakarmor](https://github.com/Dgkncn/antigravity-breakarmor) — ⭐ 178 (Python)
+10. [lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab) — ⭐ 153 (JavaScript)
 
 <!-- TRENDING:END -->
 
