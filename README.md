@@ -5,16 +5,16 @@ A daily archive of GitHub's most-starred **new** repositories — updated automa
 <!-- TRENDING:START -->
 ## Today (2026-12-13)
 
-1. [MeshInfiltratorGuide/Lossless-Scaling-2026](https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026) — ⭐ 1355 (HTML)
-2. [anomalyco/blood](https://github.com/anomalyco/blood) — ⭐ 1150
-3. [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) — ⭐ 484 (Python)
-4. [huami1314/Facet](https://github.com/huami1314/Facet) — ⭐ 333 (Swift)
-5. [Villageuepincers/GTA6-Vice-City-Port-Research](https://github.com/Villageuepincers/GTA6-Vice-City-Port-Research) — ⭐ 216
-6. [UniteArrowChaos/GTA6-Vice-City-PC-Research](https://github.com/UniteArrowChaos/GTA6-Vice-City-PC-Research) — ⭐ 216
-7. [WraithRegentBeam/GTA6-Vice-City-Windows-Research](https://github.com/WraithRegentBeam/GTA6-Vice-City-Windows-Research) — ⭐ 216
-8. [YottaFlamingo/GTA6-Vice-City-Desktop-Research](https://github.com/YottaFlamingo/GTA6-Vice-City-Desktop-Research) — ⭐ 216
-9. [Dgkncn/antigravity-breakarmor](https://github.com/Dgkncn/antigravity-breakarmor) — ⭐ 178 (Python)
-10. [lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab) — ⭐ 153 (JavaScript)
+1. [anomalyco/blood](https://github.com/anomalyco/blood) — ⭐ 1402
+2. [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) — ⭐ 663 (Python)
+3. [huami1314/Facet](https://github.com/huami1314/Facet) — ⭐ 618 (Swift)
+4. [lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab) — ⭐ 388 (JavaScript)
+5. [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) — ⭐ 378 (Python)
+6. [Dgkncn/antigravity-breakarmor](https://github.com/Dgkncn/antigravity-breakarmor) — ⭐ 324 (Python)
+7. [FONSmartChain/fsc-signet](https://github.com/FONSmartChain/fsc-signet) — ⭐ 253 (Elixir)
+8. [xsser/agx](https://github.com/xsser/agx) — ⭐ 246 (Python)
+9. [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) — ⭐ 218 (Python)
+10. [Villageuepincers/GTA6-Vice-City-Port-Research](https://github.com/Villageuepincers/GTA6-Vice-City-Port-Research) — ⭐ 216
 
 <!-- TRENDING:END -->
 
