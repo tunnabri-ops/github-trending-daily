@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-13)
+## Today (2026-12-14)
 
-1. [anomalyco/blood](https://github.com/anomalyco/blood) — ⭐ 1402
-2. [hejingzhouai/geminidock](https://github.com/hejingzhouai/geminidock) — ⭐ 663 (Python)
-3. [huami1314/Facet](https://github.com/huami1314/Facet) — ⭐ 618 (Swift)
-4. [lovisdotio/cloud-lab](https://github.com/lovisdotio/cloud-lab) — ⭐ 388 (JavaScript)
-5. [zhenbai123/GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) — ⭐ 378 (Python)
-6. [Dgkncn/antigravity-breakarmor](https://github.com/Dgkncn/antigravity-breakarmor) — ⭐ 324 (Python)
-7. [FONSmartChain/fsc-signet](https://github.com/FONSmartChain/fsc-signet) — ⭐ 253 (Elixir)
-8. [xsser/agx](https://github.com/xsser/agx) — ⭐ 246 (Python)
-9. [Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb) — ⭐ 218 (Python)
-10. [Villageuepincers/GTA6-Vice-City-Port-Research](https://github.com/Villageuepincers/GTA6-Vice-City-Port-Research) — ⭐ 216
+1. [MemoryRookTunnel/Lossless-Scaling-Desktop](https://github.com/MemoryRookTunnel/Lossless-Scaling-Desktop) — ⭐ 275 (HTML)
+2. [FONSmartChain/fsc-signet](https://github.com/FONSmartChain/fsc-signet) — ⭐ 269 (Elixir)
+3. [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) — ⭐ 250 (Python)
+4. [nerofrizzy/Whiskey](https://github.com/nerofrizzy/Whiskey) — ⭐ 193
+5. [KJGX66F/FreeNexaNode](https://github.com/KJGX66F/FreeNexaNode) — ⭐ 173 (JavaScript)
+6. [waterdolphinkiller/sao-100-floors](https://github.com/waterdolphinkiller/sao-100-floors) — ⭐ 171 (Python)
+7. [sahenjp/RustXNG](https://github.com/sahenjp/RustXNG) — ⭐ 167 (Rust)
+8. [yrlmz14/MacOS-on-Raspberry-Pi](https://github.com/yrlmz14/MacOS-on-Raspberry-Pi) — ⭐ 142 (Python)
+9. [Lunarion31/Sweep](https://github.com/Lunarion31/Sweep) — ⭐ 136 (Swift)
+10. [zk19177/cursor-ai-windows](https://github.com/zk19177/cursor-ai-windows) — ⭐ 103
 
 <!-- TRENDING:END -->
 
