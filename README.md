@@ -5,16 +5,16 @@ A daily archive of GitHub's most-starred **new** repositories — updated automa
 <!-- TRENDING:START -->
 ## Today (2026-12-14)
 
-1. [MemoryRookTunnel/Lossless-Scaling-Desktop](https://github.com/MemoryRookTunnel/Lossless-Scaling-Desktop) — ⭐ 275 (HTML)
-2. [FONSmartChain/fsc-signet](https://github.com/FONSmartChain/fsc-signet) — ⭐ 269 (Elixir)
-3. [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) — ⭐ 250 (Python)
-4. [nerofrizzy/Whiskey](https://github.com/nerofrizzy/Whiskey) — ⭐ 193
-5. [KJGX66F/FreeNexaNode](https://github.com/KJGX66F/FreeNexaNode) — ⭐ 173 (JavaScript)
-6. [waterdolphinkiller/sao-100-floors](https://github.com/waterdolphinkiller/sao-100-floors) — ⭐ 171 (Python)
-7. [sahenjp/RustXNG](https://github.com/sahenjp/RustXNG) — ⭐ 167 (Rust)
-8. [yrlmz14/MacOS-on-Raspberry-Pi](https://github.com/yrlmz14/MacOS-on-Raspberry-Pi) — ⭐ 142 (Python)
-9. [Lunarion31/Sweep](https://github.com/Lunarion31/Sweep) — ⭐ 136 (Swift)
-10. [zk19177/cursor-ai-windows](https://github.com/zk19177/cursor-ai-windows) — ⭐ 103
+1. [philschmidd/veyra-wallet](https://github.com/philschmidd/veyra-wallet) — ⭐ 980 (TypeScript)
+2. [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) — ⭐ 584 (Python)
+3. [Lunarion31/Sweep](https://github.com/Lunarion31/Sweep) — ⭐ 363 (Swift)
+4. [FONSmartChain/fsc-signet](https://github.com/FONSmartChain/fsc-signet) — ⭐ 270 (Elixir)
+5. [thita-ai/take-home-assignments](https://github.com/thita-ai/take-home-assignments) — ⭐ 241 (Python)
+6. [sahenjp/RustXNG](https://github.com/sahenjp/RustXNG) — ⭐ 235 (Rust)
+7. [yrlmz14/MacOS-on-Raspberry-Pi](https://github.com/yrlmz14/MacOS-on-Raspberry-Pi) — ⭐ 212 (Python)
+8. [waterdolphinkiller/sao-100-floors](https://github.com/waterdolphinkiller/sao-100-floors) — ⭐ 193 (Python)
+9. [KJGX66F/FreeNexaNode](https://github.com/KJGX66F/FreeNexaNode) — ⭐ 182 (JavaScript)
+10. [crispens/fanqiecli](https://github.com/crispens/fanqiecli) — ⭐ 172 (Shell)
 
 <!-- TRENDING:END -->
 
