@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-14)
+## Today (2026-12-15)
 
-1. [philschmidd/veyra-wallet](https://github.com/philschmidd/veyra-wallet) — ⭐ 980 (TypeScript)
-2. [cayden970207/nb3-pixel-character-craft](https://github.com/cayden970207/nb3-pixel-character-craft) — ⭐ 584 (Python)
-3. [Lunarion31/Sweep](https://github.com/Lunarion31/Sweep) — ⭐ 363 (Swift)
-4. [FONSmartChain/fsc-signet](https://github.com/FONSmartChain/fsc-signet) — ⭐ 270 (Elixir)
-5. [thita-ai/take-home-assignments](https://github.com/thita-ai/take-home-assignments) — ⭐ 241 (Python)
-6. [sahenjp/RustXNG](https://github.com/sahenjp/RustXNG) — ⭐ 235 (Rust)
-7. [yrlmz14/MacOS-on-Raspberry-Pi](https://github.com/yrlmz14/MacOS-on-Raspberry-Pi) — ⭐ 212 (Python)
-8. [waterdolphinkiller/sao-100-floors](https://github.com/waterdolphinkiller/sao-100-floors) — ⭐ 193 (Python)
-9. [KJGX66F/FreeNexaNode](https://github.com/KJGX66F/FreeNexaNode) — ⭐ 182 (JavaScript)
-10. [crispens/fanqiecli](https://github.com/crispens/fanqiecli) — ⭐ 172 (Shell)
+1. [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — ⭐ 5761 (Python)
+2. [saadkamal/opensky](https://github.com/saadkamal/opensky) — ⭐ 777 (JavaScript)
+3. [ds-kimi/keytremor](https://github.com/ds-kimi/keytremor) — ⭐ 477 (Python)
+4. [vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa) — ⭐ 469 (Python)
+5. [IdentityCop/car-negotiation-skill](https://github.com/IdentityCop/car-negotiation-skill) — ⭐ 441
+6. [RitOnchain/awesome-free-fable](https://github.com/RitOnchain/awesome-free-fable) — ⭐ 407 (Python)
+7. [icodehq/icode-dive](https://github.com/icodehq/icode-dive) — ⭐ 320 (Go)
+8. [joranemla/hotd0g-files](https://github.com/joranemla/hotd0g-files) — ⭐ 313 (Objective-C)
+9. [BraDeep-AI/AI-HotStuff](https://github.com/BraDeep-AI/AI-HotStuff) — ⭐ 282
+10. [budongdaimadejilao/BandPilot](https://github.com/budongdaimadejilao/BandPilot) — ⭐ 280 (Kotlin)
 
 <!-- TRENDING:END -->
 
