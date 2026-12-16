@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-15)
+## Today (2026-12-16)
 
-1. [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — ⭐ 5761 (Python)
-2. [saadkamal/opensky](https://github.com/saadkamal/opensky) — ⭐ 777 (JavaScript)
-3. [ds-kimi/keytremor](https://github.com/ds-kimi/keytremor) — ⭐ 477 (Python)
-4. [vanwayplus/open_solved_jepa](https://github.com/vanwayplus/open_solved_jepa) — ⭐ 469 (Python)
-5. [IdentityCop/car-negotiation-skill](https://github.com/IdentityCop/car-negotiation-skill) — ⭐ 441
-6. [RitOnchain/awesome-free-fable](https://github.com/RitOnchain/awesome-free-fable) — ⭐ 407 (Python)
-7. [icodehq/icode-dive](https://github.com/icodehq/icode-dive) — ⭐ 320 (Go)
-8. [joranemla/hotd0g-files](https://github.com/joranemla/hotd0g-files) — ⭐ 313 (Objective-C)
-9. [BraDeep-AI/AI-HotStuff](https://github.com/BraDeep-AI/AI-HotStuff) — ⭐ 282
-10. [budongdaimadejilao/BandPilot](https://github.com/budongdaimadejilao/BandPilot) — ⭐ 280 (Kotlin)
+1. [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — ⭐ 13935 (Python)
+2. [IdentityCop/car-negotiation-skill](https://github.com/IdentityCop/car-negotiation-skill) — ⭐ 555
+3. [icodehq/icode-dive](https://github.com/icodehq/icode-dive) — ⭐ 489 (Go)
+4. [geohot0199/JEPA](https://github.com/geohot0199/JEPA) — ⭐ 435 (Python)
+5. [lymvista/DeskDive](https://github.com/lymvista/DeskDive) — ⭐ 274 (Rust)
+6. [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) — ⭐ 259 (Python)
+7. [naklecha/caramel-2](https://github.com/naklecha/caramel-2) — ⭐ 254 (Python)
+8. [RitOnchain/awesome-claude-certifications](https://github.com/RitOnchain/awesome-claude-certifications) — ⭐ 225 (Python)
+9. [current/matter](https://github.com/current/matter) — ⭐ 216 (TypeScript)
+10. [os6/nocamera](https://github.com/os6/nocamera) — ⭐ 209 (Swift)
 
 <!-- TRENDING:END -->
 
