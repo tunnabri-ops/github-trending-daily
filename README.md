@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-16)
+## Today (2026-12-17)
 
-1. [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — ⭐ 13935 (Python)
-2. [IdentityCop/car-negotiation-skill](https://github.com/IdentityCop/car-negotiation-skill) — ⭐ 555
-3. [icodehq/icode-dive](https://github.com/icodehq/icode-dive) — ⭐ 489 (Go)
-4. [geohot0199/JEPA](https://github.com/geohot0199/JEPA) — ⭐ 435 (Python)
-5. [lymvista/DeskDive](https://github.com/lymvista/DeskDive) — ⭐ 274 (Rust)
-6. [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) — ⭐ 259 (Python)
-7. [naklecha/caramel-2](https://github.com/naklecha/caramel-2) — ⭐ 254 (Python)
-8. [RitOnchain/awesome-claude-certifications](https://github.com/RitOnchain/awesome-claude-certifications) — ⭐ 225 (Python)
-9. [current/matter](https://github.com/current/matter) — ⭐ 216 (TypeScript)
-10. [os6/nocamera](https://github.com/os6/nocamera) — ⭐ 209 (Swift)
+1. [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) — ⭐ 814 (JavaScript)
+2. [naklecha/caramel-2](https://github.com/naklecha/caramel-2) — ⭐ 528 (Python)
+3. [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) — ⭐ 367 (Python)
+4. [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw) — ⭐ 288 (Python)
+5. [Send-from-my-Claude/AI-book](https://github.com/Send-from-my-Claude/AI-book) — ⭐ 279
+6. [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM) — ⭐ 237 (Java)
+7. [wesbos/freshbos](https://github.com/wesbos/freshbos) — ⭐ 189 (TypeScript)
+8. [feralsharkprovide/Lossless-Scaling-Desktop](https://github.com/feralsharkprovide/Lossless-Scaling-Desktop) — ⭐ 171 (HTML)
+9. [DanielOu1208/stardive](https://github.com/DanielOu1208/stardive) — ⭐ 166 (Swift)
+10. [voyager-so/physika](https://github.com/voyager-so/physika) — ⭐ 154 (Python)
 
 <!-- TRENDING:END -->
 
