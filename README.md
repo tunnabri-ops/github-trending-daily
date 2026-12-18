@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-17)
+## Today (2026-12-18)
 
-1. [SirilLM/siri-llm](https://github.com/SirilLM/siri-llm) — ⭐ 814 (JavaScript)
-2. [naklecha/caramel-2](https://github.com/naklecha/caramel-2) — ⭐ 528 (Python)
-3. [TiElixir/blender-anything](https://github.com/TiElixir/blender-anything) — ⭐ 367 (Python)
-4. [xzx34/PaperDraw](https://github.com/xzx34/PaperDraw) — ⭐ 288 (Python)
-5. [Send-from-my-Claude/AI-book](https://github.com/Send-from-my-Claude/AI-book) — ⭐ 279
-6. [huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM) — ⭐ 237 (Java)
-7. [wesbos/freshbos](https://github.com/wesbos/freshbos) — ⭐ 189 (TypeScript)
-8. [feralsharkprovide/Lossless-Scaling-Desktop](https://github.com/feralsharkprovide/Lossless-Scaling-Desktop) — ⭐ 171 (HTML)
-9. [DanielOu1208/stardive](https://github.com/DanielOu1208/stardive) — ⭐ 166 (Swift)
-10. [voyager-so/physika](https://github.com/voyager-so/physika) — ⭐ 154 (Python)
+1. [jd-opensource/AnyDive](https://github.com/jd-opensource/AnyDive) — ⭐ 506 (JavaScript)
+2. [arkanapatrick/AI-Waifu-Generator](https://github.com/arkanapatrick/AI-Waifu-Generator) — ⭐ 502 (Python)
+3. [anbianpatrick/AI-Manga-Girl-Generator](https://github.com/anbianpatrick/AI-Manga-Girl-Generator) — ⭐ 495 (Python)
+4. [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) — ⭐ 457 (PowerShell)
+5. [challmy/Sharkode](https://github.com/challmy/Sharkode) — ⭐ 353 (Go)
+6. [web-casa/divemakeup](https://github.com/web-casa/divemakeup) — ⭐ 267 (Go)
+7. [Borix-FX-Download/.github](https://github.com/Borix-FX-Download/.github) — ⭐ 196
+8. [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) — ⭐ 190 (C)
+9. [ozgurdesign/irogasane](https://github.com/ozgurdesign/irogasane) — ⭐ 177
+10. [wy51ai/weduboard](https://github.com/wy51ai/weduboard) — ⭐ 169 (TypeScript)
 
 <!-- TRENDING:END -->
 
