@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-18)
+## Today (2026-12-19)
 
-1. [jd-opensource/AnyDive](https://github.com/jd-opensource/AnyDive) — ⭐ 506 (JavaScript)
-2. [arkanapatrick/AI-Waifu-Generator](https://github.com/arkanapatrick/AI-Waifu-Generator) — ⭐ 502 (Python)
-3. [anbianpatrick/AI-Manga-Girl-Generator](https://github.com/anbianpatrick/AI-Manga-Girl-Generator) — ⭐ 495 (Python)
-4. [51bodila/101-percent-of-astra-6.3](https://github.com/51bodila/101-percent-of-astra-6.3) — ⭐ 457 (PowerShell)
-5. [challmy/Sharkode](https://github.com/challmy/Sharkode) — ⭐ 353 (Go)
-6. [web-casa/divemakeup](https://github.com/web-casa/divemakeup) — ⭐ 267 (Go)
-7. [Borix-FX-Download/.github](https://github.com/Borix-FX-Download/.github) — ⭐ 196
-8. [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem) — ⭐ 190 (C)
-9. [ozgurdesign/irogasane](https://github.com/ozgurdesign/irogasane) — ⭐ 177
-10. [wy51ai/weduboard](https://github.com/wy51ai/weduboard) — ⭐ 169 (TypeScript)
+1. [pridesupplieradjust/Lossless-Scaling-2026](https://github.com/pridesupplieradjust/Lossless-Scaling-2026) — ⭐ 383 (HTML)
+2. [Lossless-ScaIing-New-Update/.github](https://github.com/Lossless-ScaIing-New-Update/.github) — ⭐ 250
+3. [Minecraft-Jenny-Mods/.github](https://github.com/Minecraft-Jenny-Mods/.github) — ⭐ 243
+4. [Free-Fire-Aimbot-Modmenu/.github](https://github.com/Free-Fire-Aimbot-Modmenu/.github) — ⭐ 237
+5. [nekt0/free-trading-apis](https://github.com/nekt0/free-trading-apis) — ⭐ 165 (JavaScript)
+6. [QazSmartVision-AI/ALPR-SDK-Android-iOS](https://github.com/QazSmartVision-AI/ALPR-SDK-Android-iOS) — ⭐ 162
+7. [QazSmartVision-AI/FaceSDK-Windows-Linux](https://github.com/QazSmartVision-AI/FaceSDK-Windows-Linux) — ⭐ 160
+8. [HoneyWhiteCloud/DirtyWrap-Android](https://github.com/HoneyWhiteCloud/DirtyWrap-Android) — ⭐ 147 (C)
+9. [JoasASantos/artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit) — ⭐ 141 (Python)
+10. [V3sr/chonk.cpp](https://github.com/V3sr/chonk.cpp) — ⭐ 137 (Python)
 
 <!-- TRENDING:END -->
 
