@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-19)
+## Today (2026-12-20)
 
-1. [pridesupplieradjust/Lossless-Scaling-2026](https://github.com/pridesupplieradjust/Lossless-Scaling-2026) — ⭐ 383 (HTML)
-2. [Lossless-ScaIing-New-Update/.github](https://github.com/Lossless-ScaIing-New-Update/.github) — ⭐ 250
-3. [Minecraft-Jenny-Mods/.github](https://github.com/Minecraft-Jenny-Mods/.github) — ⭐ 243
-4. [Free-Fire-Aimbot-Modmenu/.github](https://github.com/Free-Fire-Aimbot-Modmenu/.github) — ⭐ 237
-5. [nekt0/free-trading-apis](https://github.com/nekt0/free-trading-apis) — ⭐ 165 (JavaScript)
-6. [QazSmartVision-AI/ALPR-SDK-Android-iOS](https://github.com/QazSmartVision-AI/ALPR-SDK-Android-iOS) — ⭐ 162
-7. [QazSmartVision-AI/FaceSDK-Windows-Linux](https://github.com/QazSmartVision-AI/FaceSDK-Windows-Linux) — ⭐ 160
-8. [HoneyWhiteCloud/DirtyWrap-Android](https://github.com/HoneyWhiteCloud/DirtyWrap-Android) — ⭐ 147 (C)
-9. [JoasASantos/artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit) — ⭐ 141 (Python)
-10. [V3sr/chonk.cpp](https://github.com/V3sr/chonk.cpp) — ⭐ 137 (Python)
+1. [the-shop/mitnc](https://github.com/the-shop/mitnc) — ⭐ 4706
+2. [khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync) — ⭐ 772 (Python)
+3. [Dreamulworship/Lossless-Scaling-2026](https://github.com/Dreamulworship/Lossless-Scaling-2026) — ⭐ 488 (HTML)
+4. [RitOnchain/opentick](https://github.com/RitOnchain/opentick) — ⭐ 373 (HTML)
+5. [GTA-6-PC-Port-Reverse/.github](https://github.com/GTA-6-PC-Port-Reverse/.github) — ⭐ 364
+6. [soci-art/3uFPSync-iOS](https://github.com/soci-art/3uFPSync-iOS) — ⭐ 234 (Swift)
+7. [rafaelvieiradelima/poseidons-kiss](https://github.com/rafaelvieiradelima/poseidons-kiss) — ⭐ 207 (JavaScript)
+8. [3merillon/mote](https://github.com/3merillon/mote) — ⭐ 178 (TypeScript)
+9. [GudevPatrik/BarkLM](https://github.com/GudevPatrik/BarkLM) — ⭐ 166 (Jupyter Notebook)
+10. [Lost-Ark-LOA-Logs/.github](https://github.com/Lost-Ark-LOA-Logs/.github) — ⭐ 150
 
 <!-- TRENDING:END -->
 
