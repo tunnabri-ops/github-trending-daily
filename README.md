@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-21)
+## Today (2026-12-22)
 
-1. [LEXUGE/robotic](https://github.com/LEXUGE/robotic) — ⭐ 744
-2. [GTA-VI-Port-DownIoad/.github](https://github.com/GTA-VI-Port-DownIoad/.github) — ⭐ 313
-3. [math-fournity/jailbreaks](https://github.com/math-fournity/jailbreaks) — ⭐ 209
-4. [mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii) — ⭐ 208 (C++)
-5. [cicinauramaya/NemesIIS-Mitigation](https://github.com/cicinauramaya/NemesIIS-Mitigation) — ⭐ 205
-6. [hitxueliang/cancel-without-pain](https://github.com/hitxueliang/cancel-without-pain) — ⭐ 192
-7. [ycwdjb599-hub/ThreadFit](https://github.com/ycwdjb599-hub/ThreadFit) — ⭐ 192 (HTML)
-8. [ESP-DECT/esp-dect](https://github.com/ESP-DECT/esp-dect) — ⭐ 171 (C)
-9. [Lost-Ark-LOA-Logs/.github](https://github.com/Lost-Ark-LOA-Logs/.github) — ⭐ 149
-10. [yaojingang/AIChat](https://github.com/yaojingang/AIChat) — ⭐ 127 (TypeScript)
+1. [21ar/open-ui](https://github.com/21ar/open-ui) — ⭐ 800 (Swift)
+2. [whstudio123/ChipCell](https://github.com/whstudio123/ChipCell) — ⭐ 785 (C)
+3. [Destroyerterbarn/PClabs](https://github.com/Destroyerterbarn/PClabs) — ⭐ 273 (Perl)
+4. [ktiays/UiUi](https://github.com/ktiays/UiUi) — ⭐ 260 (C++)
+5. [madriztra/Madify](https://github.com/madriztra/Madify) — ⭐ 241
+6. [adhikary97/RingScope](https://github.com/adhikary97/RingScope) — ⭐ 235 (Swift)
+7. [yaojingang/AIChat](https://github.com/yaojingang/AIChat) — ⭐ 230 (TypeScript)
+8. [SaveRift/ViceExchange](https://github.com/SaveRift/ViceExchange) — ⭐ 227 (JavaScript)
+9. [taehnkim/webxtract](https://github.com/taehnkim/webxtract) — ⭐ 220 (JavaScript)
+10. [CircuitClerk/kmslabs](https://github.com/CircuitClerk/kmslabs) — ⭐ 186 (Dart)
 
 <!-- TRENDING:END -->
 
