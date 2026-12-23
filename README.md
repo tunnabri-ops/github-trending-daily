@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-22)
+## Today (2026-12-23)
 
-1. [21ar/open-ui](https://github.com/21ar/open-ui) — ⭐ 800 (Swift)
-2. [whstudio123/ChipCell](https://github.com/whstudio123/ChipCell) — ⭐ 785 (C)
-3. [Destroyerterbarn/PClabs](https://github.com/Destroyerterbarn/PClabs) — ⭐ 273 (Perl)
-4. [ktiays/UiUi](https://github.com/ktiays/UiUi) — ⭐ 260 (C++)
-5. [madriztra/Madify](https://github.com/madriztra/Madify) — ⭐ 241
-6. [adhikary97/RingScope](https://github.com/adhikary97/RingScope) — ⭐ 235 (Swift)
-7. [yaojingang/AIChat](https://github.com/yaojingang/AIChat) — ⭐ 230 (TypeScript)
-8. [SaveRift/ViceExchange](https://github.com/SaveRift/ViceExchange) — ⭐ 227 (JavaScript)
-9. [taehnkim/webxtract](https://github.com/taehnkim/webxtract) — ⭐ 220 (JavaScript)
-10. [CircuitClerk/kmslabs](https://github.com/CircuitClerk/kmslabs) — ⭐ 186 (Dart)
+1. [RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow](https://github.com/RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow) — ⭐ 514
+2. [RamCarrierHelix/Lumafly-Lantern](https://github.com/RamCarrierHelix/Lumafly-Lantern) — ⭐ 513
+3. [Radianceunderspade/Converseen-Prism](https://github.com/Radianceunderspade/Converseen-Prism) — ⭐ 513
+4. [Rayuifortress/Stardrop-Enhanced](https://github.com/Rayuifortress/Stardrop-Enhanced) — ⭐ 513
+5. [RealmObelisk/AQUA-Studio](https://github.com/RealmObelisk/AQUA-Studio) — ⭐ 513
+6. [RapidLordVestibule/SatisfactoryModManager-Foundry](https://github.com/RapidLordVestibule/SatisfactoryModManager-Foundry) — ⭐ 513
+7. [SolicitorWall/Lossless-Scaling-Desktop](https://github.com/SolicitorWall/Lossless-Scaling-Desktop) — ⭐ 317 (HTML)
+8. [taylorotwell/tables](https://github.com/taylorotwell/tables) — ⭐ 212 (Rust)
+9. [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest) — ⭐ 199 (Python)
+10. [YILING0013/character-rig-craft](https://github.com/YILING0013/character-rig-craft) — ⭐ 178 (Python)
 
 <!-- TRENDING:END -->
 
