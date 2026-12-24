@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-23)
+## Today (2026-12-24)
 
-1. [RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow](https://github.com/RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow) — ⭐ 514
-2. [RamCarrierHelix/Lumafly-Lantern](https://github.com/RamCarrierHelix/Lumafly-Lantern) — ⭐ 513
-3. [Radianceunderspade/Converseen-Prism](https://github.com/Radianceunderspade/Converseen-Prism) — ⭐ 513
-4. [Rayuifortress/Stardrop-Enhanced](https://github.com/Rayuifortress/Stardrop-Enhanced) — ⭐ 513
-5. [RealmObelisk/AQUA-Studio](https://github.com/RealmObelisk/AQUA-Studio) — ⭐ 513
-6. [RapidLordVestibule/SatisfactoryModManager-Foundry](https://github.com/RapidLordVestibule/SatisfactoryModManager-Foundry) — ⭐ 513
-7. [SolicitorWall/Lossless-Scaling-Desktop](https://github.com/SolicitorWall/Lossless-Scaling-Desktop) — ⭐ 317 (HTML)
-8. [taylorotwell/tables](https://github.com/taylorotwell/tables) — ⭐ 212 (Rust)
-9. [khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest) — ⭐ 199 (Python)
-10. [YILING0013/character-rig-craft](https://github.com/YILING0013/character-rig-craft) — ⭐ 178 (Python)
+1. [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) — ⭐ 549 (Python)
+2. [houlong-xiong/Harmonic-Reasoning](https://github.com/houlong-xiong/Harmonic-Reasoning) — ⭐ 547 (Python)
+3. [owencherry/CVE-2026-142748-Defender](https://github.com/owencherry/CVE-2026-142748-Defender) — ⭐ 358
+4. [owencherry/ASPNET-CVE-2026-142748-Hardening](https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening) — ⭐ 355
+5. [imetn/homelab-os](https://github.com/imetn/homelab-os) — ⭐ 308 (Go)
+6. [Roboparty/INTACT-Zero](https://github.com/Roboparty/INTACT-Zero) — ⭐ 299 (HTML)
+7. [owencherry/NemesIIS-Shield](https://github.com/owencherry/NemesIIS-Shield) — ⭐ 253
+8. [bharinosha/deepseek-harness-pojia](https://github.com/bharinosha/deepseek-harness-pojia) — ⭐ 253 (Python)
+9. [Albert-Weasker/awesome-geo-benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks) — ⭐ 238
+10. [cihataykas/talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) — ⭐ 228 (Kotlin)
 
 <!-- TRENDING:END -->
 
