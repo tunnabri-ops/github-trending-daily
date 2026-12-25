@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-24)
+## Today (2026-12-25)
 
-1. [zeeekh35k/deepseek-pojia](https://github.com/zeeekh35k/deepseek-pojia) — ⭐ 549 (Python)
-2. [houlong-xiong/Harmonic-Reasoning](https://github.com/houlong-xiong/Harmonic-Reasoning) — ⭐ 547 (Python)
-3. [owencherry/CVE-2026-142748-Defender](https://github.com/owencherry/CVE-2026-142748-Defender) — ⭐ 358
-4. [owencherry/ASPNET-CVE-2026-142748-Hardening](https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening) — ⭐ 355
-5. [imetn/homelab-os](https://github.com/imetn/homelab-os) — ⭐ 308 (Go)
-6. [Roboparty/INTACT-Zero](https://github.com/Roboparty/INTACT-Zero) — ⭐ 299 (HTML)
-7. [owencherry/NemesIIS-Shield](https://github.com/owencherry/NemesIIS-Shield) — ⭐ 253
-8. [bharinosha/deepseek-harness-pojia](https://github.com/bharinosha/deepseek-harness-pojia) — ⭐ 253 (Python)
-9. [Albert-Weasker/awesome-geo-benchmarks](https://github.com/Albert-Weasker/awesome-geo-benchmarks) — ⭐ 238
-10. [cihataykas/talktofit-3d-exercises](https://github.com/cihataykas/talktofit-3d-exercises) — ⭐ 228 (Kotlin)
+1. [yetone/alma](https://github.com/yetone/alma) — ⭐ 3084 (Go)
+2. [farmerjiang/Cyber-Museum-Zihan-Meng](https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng) — ⭐ 1336
+3. [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) — ⭐ 1151 (Python)
+4. [graphviceroymodify/Lossless-Scaling-Desktop](https://github.com/graphviceroymodify/Lossless-Scaling-Desktop) — ⭐ 497
+5. [perfree/deskglaze](https://github.com/perfree/deskglaze) — ⭐ 318 (Rust)
+6. [URBoRTEX/fartuk-resto](https://github.com/URBoRTEX/fartuk-resto) — ⭐ 302 (HTML)
+7. [startvoyager/project-genesis](https://github.com/startvoyager/project-genesis) — ⭐ 284 (JavaScript)
+8. [garycaogan/gary-hometown-3d](https://github.com/garycaogan/gary-hometown-3d) — ⭐ 272 (Python)
+9. [aimrdy/dotta-experiments](https://github.com/aimrdy/dotta-experiments) — ⭐ 237 (JavaScript)
+10. [fursonek/smooth](https://github.com/fursonek/smooth) — ⭐ 234 (Rust)
 
 <!-- TRENDING:END -->
 
