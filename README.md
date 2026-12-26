@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-25)
+## Today (2026-12-26)
 
-1. [yetone/alma](https://github.com/yetone/alma) — ⭐ 3084 (Go)
-2. [farmerjiang/Cyber-Museum-Zihan-Meng](https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng) — ⭐ 1336
-3. [adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert) — ⭐ 1151 (Python)
-4. [graphviceroymodify/Lossless-Scaling-Desktop](https://github.com/graphviceroymodify/Lossless-Scaling-Desktop) — ⭐ 497
-5. [perfree/deskglaze](https://github.com/perfree/deskglaze) — ⭐ 318 (Rust)
-6. [URBoRTEX/fartuk-resto](https://github.com/URBoRTEX/fartuk-resto) — ⭐ 302 (HTML)
-7. [startvoyager/project-genesis](https://github.com/startvoyager/project-genesis) — ⭐ 284 (JavaScript)
-8. [garycaogan/gary-hometown-3d](https://github.com/garycaogan/gary-hometown-3d) — ⭐ 272 (Python)
-9. [aimrdy/dotta-experiments](https://github.com/aimrdy/dotta-experiments) — ⭐ 237 (JavaScript)
-10. [fursonek/smooth](https://github.com/fursonek/smooth) — ⭐ 234 (Rust)
+1. [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) — ⭐ 1039 (C)
+2. [Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2) — ⭐ 972 (Python)
+3. [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) — ⭐ 829 (JavaScript)
+4. [truezardfadilah/gta6-vodka-port](https://github.com/truezardfadilah/gta6-vodka-port) — ⭐ 492
+5. [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) — ⭐ 468 (Swift)
+6. [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) — ⭐ 413 (Objective-C)
+7. [rysana-os/ftlc](https://github.com/rysana-os/ftlc) — ⭐ 236 (C++)
+8. [davynaut/mcp-compat](https://github.com/davynaut/mcp-compat) — ⭐ 182 (JavaScript)
+9. [rammcodes/rust-studio](https://github.com/rammcodes/rust-studio) — ⭐ 182 (Rust)
+10. [madewithcue/cuedesign](https://github.com/madewithcue/cuedesign) — ⭐ 156 (TypeScript)
 
 <!-- TRENDING:END -->
 
