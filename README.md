@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-26)
+## Today (2026-12-27)
 
-1. [anomalyco/bloodshot](https://github.com/anomalyco/bloodshot) — ⭐ 1039 (C)
-2. [Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2) — ⭐ 972 (Python)
-3. [context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser) — ⭐ 829 (JavaScript)
-4. [truezardfadilah/gta6-vodka-port](https://github.com/truezardfadilah/gta6-vodka-port) — ⭐ 492
-5. [brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor) — ⭐ 468 (Swift)
-6. [Revealer-team/Terminus](https://github.com/Revealer-team/Terminus) — ⭐ 413 (Objective-C)
-7. [rysana-os/ftlc](https://github.com/rysana-os/ftlc) — ⭐ 236 (C++)
-8. [davynaut/mcp-compat](https://github.com/davynaut/mcp-compat) — ⭐ 182 (JavaScript)
-9. [rammcodes/rust-studio](https://github.com/rammcodes/rust-studio) — ⭐ 182 (Rust)
-10. [madewithcue/cuedesign](https://github.com/madewithcue/cuedesign) — ⭐ 156 (TypeScript)
+1. [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) — ⭐ 1627 (HTML)
+2. [everettjf/PocketNT](https://github.com/everettjf/PocketNT) — ⭐ 821 (C++)
+3. [ashhart/HKV](https://github.com/ashhart/HKV) — ⭐ 499 (Python)
+4. [andrewtdiz/anime-pilot](https://github.com/andrewtdiz/anime-pilot) — ⭐ 393 (TypeScript)
+5. [meliatikah9/puubg](https://github.com/meliatikah9/puubg) — ⭐ 358 (CSS)
+6. [RysanaOS/FTLC](https://github.com/RysanaOS/FTLC) — ⭐ 350 (JavaScript)
+7. [Ping-2o/lara-f2](https://github.com/Ping-2o/lara-f2) — ⭐ 197 (Objective-C)
+8. [PerspectiveParakeet/GTA-6-VODKA](https://github.com/PerspectiveParakeet/GTA-6-VODKA) — ⭐ 183
+9. [SSS-Sunshine/QwenDive](https://github.com/SSS-Sunshine/QwenDive) — ⭐ 180 (Python)
+10. [traefik49/rustcht](https://github.com/traefik49/rustcht) — ⭐ 177 (CSS)
 
 <!-- TRENDING:END -->
 
