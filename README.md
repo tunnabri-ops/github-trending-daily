@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-27)
+## Today (2026-12-28)
 
-1. [ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop) — ⭐ 1627 (HTML)
-2. [everettjf/PocketNT](https://github.com/everettjf/PocketNT) — ⭐ 821 (C++)
-3. [ashhart/HKV](https://github.com/ashhart/HKV) — ⭐ 499 (Python)
-4. [andrewtdiz/anime-pilot](https://github.com/andrewtdiz/anime-pilot) — ⭐ 393 (TypeScript)
-5. [meliatikah9/puubg](https://github.com/meliatikah9/puubg) — ⭐ 358 (CSS)
-6. [RysanaOS/FTLC](https://github.com/RysanaOS/FTLC) — ⭐ 350 (JavaScript)
-7. [Ping-2o/lara-f2](https://github.com/Ping-2o/lara-f2) — ⭐ 197 (Objective-C)
-8. [PerspectiveParakeet/GTA-6-VODKA](https://github.com/PerspectiveParakeet/GTA-6-VODKA) — ⭐ 183
-9. [SSS-Sunshine/QwenDive](https://github.com/SSS-Sunshine/QwenDive) — ⭐ 180 (Python)
-10. [traefik49/rustcht](https://github.com/traefik49/rustcht) — ⭐ 177 (CSS)
+1. [AlbionDevTeam/albion-security-disclosure](https://github.com/AlbionDevTeam/albion-security-disclosure) — ⭐ 338
+2. [EddizEge/nobody](https://github.com/EddizEge/nobody) — ⭐ 318 (TypeScript)
+3. [ashhart/Orbit](https://github.com/ashhart/Orbit) — ⭐ 307 (Swift)
+4. [bazelairflow/marvelrivalscheat](https://github.com/bazelairflow/marvelrivalscheat) — ⭐ 292 (CSS)
+5. [DoneitP1/DepBisect](https://github.com/DoneitP1/DepBisect) — ⭐ 254 (Python)
+6. [SawellApp/Daily-H1B-Sponsorship-Positions-2027](https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027) — ⭐ 253
+7. [deepopen-com/daacoo](https://github.com/deepopen-com/daacoo) — ⭐ 208 (TypeScript)
+8. [aigamedev916/anime-body](https://github.com/aigamedev916/anime-body) — ⭐ 178 (Rust)
+9. [Fortnite-ModMenu-Download/.github](https://github.com/Fortnite-ModMenu-Download/.github) — ⭐ 175
+10. [CS2-Modmenu-Download/.github](https://github.com/CS2-Modmenu-Download/.github) — ⭐ 174
 
 <!-- TRENDING:END -->
 
