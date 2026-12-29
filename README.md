@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-28)
+## Today (2026-12-29)
 
-1. [AlbionDevTeam/albion-security-disclosure](https://github.com/AlbionDevTeam/albion-security-disclosure) — ⭐ 338
-2. [EddizEge/nobody](https://github.com/EddizEge/nobody) — ⭐ 318 (TypeScript)
-3. [ashhart/Orbit](https://github.com/ashhart/Orbit) — ⭐ 307 (Swift)
-4. [bazelairflow/marvelrivalscheat](https://github.com/bazelairflow/marvelrivalscheat) — ⭐ 292 (CSS)
-5. [DoneitP1/DepBisect](https://github.com/DoneitP1/DepBisect) — ⭐ 254 (Python)
-6. [SawellApp/Daily-H1B-Sponsorship-Positions-2027](https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027) — ⭐ 253
-7. [deepopen-com/daacoo](https://github.com/deepopen-com/daacoo) — ⭐ 208 (TypeScript)
-8. [aigamedev916/anime-body](https://github.com/aigamedev916/anime-body) — ⭐ 178 (Rust)
-9. [Fortnite-ModMenu-Download/.github](https://github.com/Fortnite-ModMenu-Download/.github) — ⭐ 175
-10. [CS2-Modmenu-Download/.github](https://github.com/CS2-Modmenu-Download/.github) — ⭐ 174
+1. [zhinea/tinydroid](https://github.com/zhinea/tinydroid) — ⭐ 1125 (C)
+2. [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) — ⭐ 756 (Kotlin)
+3. [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) — ⭐ 640 (JavaScript)
+4. [SandAI-org/MAGI-2](https://github.com/SandAI-org/MAGI-2) — ⭐ 529 (Python)
+5. [kathaleenprahm/Sentinel-edr-lite](https://github.com/kathaleenprahm/Sentinel-edr-lite) — ⭐ 400
+6. [kathaleenprahm/Disk-sentinel-cli](https://github.com/kathaleenprahm/Disk-sentinel-cli) — ⭐ 400
+7. [kathaleenprahm/Local-grammar-guard](https://github.com/kathaleenprahm/Local-grammar-guard) — ⭐ 395
+8. [AlbionDevTeam/albion-security-disclosure](https://github.com/AlbionDevTeam/albion-security-disclosure) — ⭐ 338
+9. [every-app/openhawk](https://github.com/every-app/openhawk) — ⭐ 331 (TypeScript)
+10. [LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check) — ⭐ 257 (Python)
 
 <!-- TRENDING:END -->
 
