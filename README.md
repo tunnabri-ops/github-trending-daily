@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-29)
+## Today (2026-12-30)
 
-1. [zhinea/tinydroid](https://github.com/zhinea/tinydroid) — ⭐ 1125 (C)
-2. [NarYuki/Droidmony](https://github.com/NarYuki/Droidmony) — ⭐ 756 (Kotlin)
-3. [farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x) — ⭐ 640 (JavaScript)
-4. [SandAI-org/MAGI-2](https://github.com/SandAI-org/MAGI-2) — ⭐ 529 (Python)
-5. [kathaleenprahm/Sentinel-edr-lite](https://github.com/kathaleenprahm/Sentinel-edr-lite) — ⭐ 400
-6. [kathaleenprahm/Disk-sentinel-cli](https://github.com/kathaleenprahm/Disk-sentinel-cli) — ⭐ 400
-7. [kathaleenprahm/Local-grammar-guard](https://github.com/kathaleenprahm/Local-grammar-guard) — ⭐ 395
-8. [AlbionDevTeam/albion-security-disclosure](https://github.com/AlbionDevTeam/albion-security-disclosure) — ⭐ 338
-9. [every-app/openhawk](https://github.com/every-app/openhawk) — ⭐ 331 (TypeScript)
-10. [LayoutXML/Umber-Finch-check](https://github.com/LayoutXML/Umber-Finch-check) — ⭐ 257 (Python)
+1. [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) — ⭐ 2118 (TypeScript)
+2. [constantterm/gln](https://github.com/constantterm/gln) — ⭐ 1883 (Lean)
+3. [Hyori14/Test](https://github.com/Hyori14/Test) — ⭐ 716
+4. [stlin256/paper-broadside](https://github.com/stlin256/paper-broadside) — ⭐ 411 (Python)
+5. [s-kris/transfuse](https://github.com/s-kris/transfuse) — ⭐ 390 (Shell)
+6. [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) — ⭐ 327 (Python)
+7. [rileycx/better-microcopy](https://github.com/rileycx/better-microcopy) — ⭐ 309 (Python)
+8. [R44VC0RP/bleed](https://github.com/R44VC0RP/bleed) — ⭐ 305
+9. [elsyegvirre/TokenPulse](https://github.com/elsyegvirre/TokenPulse) — ⭐ 260
+10. [elsyegvirre/ClipBrain](https://github.com/elsyegvirre/ClipBrain) — ⭐ 258
 
 <!-- TRENDING:END -->
 
