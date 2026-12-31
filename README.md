@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-30)
+## Today (2026-12-31)
 
-1. [andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai) — ⭐ 2118 (TypeScript)
-2. [constantterm/gln](https://github.com/constantterm/gln) — ⭐ 1883 (Lean)
-3. [Hyori14/Test](https://github.com/Hyori14/Test) — ⭐ 716
-4. [stlin256/paper-broadside](https://github.com/stlin256/paper-broadside) — ⭐ 411 (Python)
-5. [s-kris/transfuse](https://github.com/s-kris/transfuse) — ⭐ 390 (Shell)
-6. [mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy) — ⭐ 327 (Python)
-7. [rileycx/better-microcopy](https://github.com/rileycx/better-microcopy) — ⭐ 309 (Python)
-8. [R44VC0RP/bleed](https://github.com/R44VC0RP/bleed) — ⭐ 305
-9. [elsyegvirre/TokenPulse](https://github.com/elsyegvirre/TokenPulse) — ⭐ 260
-10. [elsyegvirre/ClipBrain](https://github.com/elsyegvirre/ClipBrain) — ⭐ 258
+1. [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) — ⭐ 2985 (Python)
+2. [Spynovastaple/Lossless-Scaling-Desktop](https://github.com/Spynovastaple/Lossless-Scaling-Desktop) — ⭐ 1154 (HTML)
+3. [AffPapa/Kaban](https://github.com/AffPapa/Kaban) — ⭐ 927 (Swift)
+4. [xraymemory/shrooms.md](https://github.com/xraymemory/shrooms.md) — ⭐ 781
+5. [34306/jinsb](https://github.com/34306/jinsb) — ⭐ 609 (Assembly)
+6. [luisMDev/game-mechanics-skill](https://github.com/luisMDev/game-mechanics-skill) — ⭐ 517
+7. [shibten/SOLBE](https://github.com/shibten/SOLBE) — ⭐ 508 (Swift)
+8. [toyxyz/Anime-Character-AI-Guide](https://github.com/toyxyz/Anime-Character-AI-Guide) — ⭐ 382 (HTML)
+9. [Zefan-Cai/LastKV](https://github.com/Zefan-Cai/LastKV) — ⭐ 345 (Python)
+10. [knottyapartme/gta6-pc-port-launcher](https://github.com/knottyapartme/gta6-pc-port-launcher) — ⭐ 272 (Rust)
 
 <!-- TRENDING:END -->
 
