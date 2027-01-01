@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2026-12-31)
+## Today (2027-01-01)
 
-1. [DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) — ⭐ 2985 (Python)
-2. [Spynovastaple/Lossless-Scaling-Desktop](https://github.com/Spynovastaple/Lossless-Scaling-Desktop) — ⭐ 1154 (HTML)
-3. [AffPapa/Kaban](https://github.com/AffPapa/Kaban) — ⭐ 927 (Swift)
-4. [xraymemory/shrooms.md](https://github.com/xraymemory/shrooms.md) — ⭐ 781
-5. [34306/jinsb](https://github.com/34306/jinsb) — ⭐ 609 (Assembly)
-6. [luisMDev/game-mechanics-skill](https://github.com/luisMDev/game-mechanics-skill) — ⭐ 517
-7. [shibten/SOLBE](https://github.com/shibten/SOLBE) — ⭐ 508 (Swift)
-8. [toyxyz/Anime-Character-AI-Guide](https://github.com/toyxyz/Anime-Character-AI-Guide) — ⭐ 382 (HTML)
-9. [Zefan-Cai/LastKV](https://github.com/Zefan-Cai/LastKV) — ⭐ 345 (Python)
-10. [knottyapartme/gta6-pc-port-launcher](https://github.com/knottyapartme/gta6-pc-port-launcher) — ⭐ 272 (Rust)
+1. [destacalestari56/wan-motion-review](https://github.com/destacalestari56/wan-motion-review) — ⭐ 996
+2. [indahcajames65/wan-video-cost-comparison](https://github.com/indahcajames65/wan-video-cost-comparison) — ⭐ 863 (HTML)
+3. [DavidBellamy/claude-sift-beacon-evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) — ⭐ 551
+4. [yasirnoori/unslop-dashboard](https://github.com/yasirnoori/unslop-dashboard) — ⭐ 400 (CSS)
+5. [KinGao294/voicedive](https://github.com/KinGao294/voicedive) — ⭐ 364 (Swift)
+6. [ogentoai/bloodstat](https://github.com/ogentoai/bloodstat) — ⭐ 287 (JavaScript)
+7. [di404/lvdou-tts](https://github.com/di404/lvdou-tts) — ⭐ 280 (Python)
+8. [Clementine5555/GTA-6-PC](https://github.com/Clementine5555/GTA-6-PC) — ⭐ 227
+9. [achimala/superdream](https://github.com/achimala/superdream) — ⭐ 216 (Swift)
+10. [52Lxcloud/luci-theme-lxinwrt](https://github.com/52Lxcloud/luci-theme-lxinwrt) — ⭐ 213 (JavaScript)
 
 <!-- TRENDING:END -->
 
