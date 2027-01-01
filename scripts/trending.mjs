@@ -31,6 +31,28 @@ export function isNsfwRepo(r) {
   const text = `${r.full_name || ""} ${r.description || ""}`;
   return NSFW_PATTERNS.some((p) => p.test(text));
 }
+
+/* Drop NSFW repos and duplicates (same full_name, any casing), keeping
+ * the first — highest-ranked — occurrence. Applied at fetch time and
+ * again at render time, like the NSFW filter. */
+export function cleanRepos(repos) {
+  const seen = new Set();
+  return (repos || []).filter((r) => {
+    if (!r || isNsfwRepo(r)) return false;
+    const key = String(r.full_name || "").toLowerCase();
+    if (!key || seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
+/* Markdown link for a repo; brackets in the name are escaped so they
+ * cannot break the link text. */
+export function repoLink(r) {
+  const name = String(r.full_name || "").replace(/([\[\]])/g, "\\$1");
+  return `[${name}](${r.html_url})`;
+}
+
 const API = "https://api.github.com/search/repositories";
 const HEADERS = {
   Accept: "application/vnd.github+json",
@@ -68,17 +90,16 @@ export async function searchRepos(query, perPage = 5) {
   }
   if (!res.ok) throw new Error(`GitHub Search API error: HTTP ${res.status}`);
   const data = await res.json();
-  return (data.items || [])
-    .map((r) => ({
+  return cleanRepos(
+    (data.items || []).map((r) => ({
       full_name: r.full_name,
       html_url: r.html_url,
       description: r.description,
       language: r.language,
       stars: r.stargazers_count,
       created_at: r.created_at,
-    }))
-    .filter((r) => !isNsfwRepo(r))
-    .slice(0, perPage);
+    })),
+  ).slice(0, perPage);
 }
 
 const DESC_LIMIT = 120;
@@ -96,7 +117,7 @@ export function cleanDescription(description) {
 }
 
 export function repoRow(r) {
-  return `| [${r.full_name}](${r.html_url}) | ${r.language || "-"} | ⭐ ${r.stars} | ${cleanDescription(r.description)} |`;
+  return `| ${repoLink(r)} | ${r.language || "-"} | ⭐ ${r.stars} | ${cleanDescription(r.description)} |`;
 }
 
 export function section(title, repos) {
@@ -107,10 +128,10 @@ export function section(title, repos) {
 }
 
 export function buildDailyMarkdown(date, globalTop, perLanguage) {
-  const cleanTop = globalTop.filter((r) => !isNsfwRepo(r));
+  const cleanTop = cleanRepos(globalTop);
   const cleanPerLanguage = perLanguage.map(({ language, repos }) => ({
     language,
-    repos: repos.filter((r) => !isNsfwRepo(r)),
+    repos: cleanRepos(repos),
   }));
   let out =
     `# Trending — ${date} (UTC)\n\nMost-starred repositories created in the last 24 hours, from GitHub's public Search API. This is not github.com/trending — GitHub has no official trending API — so "trending" here means most-starred new repos.\n\n`;
@@ -123,12 +144,11 @@ export function buildDailyMarkdown(date, globalTop, perLanguage) {
 }
 
 export function updateReadme(readme, date, globalTop) {
-  const rows = globalTop
-    .filter((r) => !isNsfwRepo(r))
+  const rows = cleanRepos(globalTop)
     .slice(0, 10)
     .map(
       (r, i) =>
-        `${i + 1}. [${r.full_name}](${r.html_url}) — ⭐ ${r.stars}${
+        `${i + 1}. ${repoLink(r)} — ⭐ ${r.stars}${
           r.language ? ` (${r.language})` : ""
         }`,
     )

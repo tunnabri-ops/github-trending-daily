@@ -9,6 +9,8 @@ import {
   updateReadme,
   isNsfwRepo,
   cleanDescription,
+  cleanRepos,
+  repoLink,
 } from "./trending.mjs";
 
 let passed = 0;
@@ -92,6 +94,15 @@ check(
   "updateReadme drops NSFW repos",
   !updateReadme(readme, "2026-12-02", [nsfw1, nsfw2, repo]).includes("nsfw"),
 );
+
+const dupe = { ...repo, full_name: "OctoCat/hello-world", stars: 1 };
+check("cleanRepos drops duplicates regardless of casing", cleanRepos([repo, dupe]).length === 1);
+check("cleanRepos keeps the first occurrence", cleanRepos([repo, dupe])[0].stars === 42);
+check("cleanRepos drops NSFW and empty entries", cleanRepos([nsfw1, null, repo]).length === 1);
+check("repoLink escapes brackets in the name",
+  repoLink({ full_name: "a/b[c]", html_url: "https://github.com/a/b" }) === "[a/b\\[c\\]](https://github.com/a/b)");
+check("updateReadme lists a duplicated repo once",
+  !updateReadme(readme, "2026-12-02", [repo, dupe]).includes("\n2. "));
 
 console.log(`\n${passed} passed, ${failed} failed.`);
 if (failed) process.exit(1);
