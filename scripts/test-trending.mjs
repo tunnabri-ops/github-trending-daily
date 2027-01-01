@@ -8,6 +8,7 @@ import {
   buildDailyMarkdown,
   updateReadme,
   isNsfwRepo,
+  cleanDescription,
 } from "./trending.mjs";
 
 let passed = 0;
@@ -43,6 +44,12 @@ const repo = {
 };
 const row = repoRow(repo);
 check("repoRow escapes pipes and newlines", row.includes("My first \\| repo with a newline") && row.includes("⭐ 42"), row);
+
+check("cleanDescription collapses whitespace", cleanDescription("a\n\tb   c") === "a b c");
+check("cleanDescription handles missing description", cleanDescription(null) === "" && cleanDescription(undefined) === "");
+const longDesc = cleanDescription("word ".repeat(40).trim());
+check("cleanDescription marks truncation with an ellipsis", longDesc.endsWith("…") && longDesc.length <= 120, longDesc);
+check("cleanDescription leaves short text untouched", cleanDescription("Short and sweet.") === "Short and sweet.");
 
 check("section with no repos", section("Empty", []).includes("_No new repositories found"));
 

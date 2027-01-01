@@ -81,9 +81,22 @@ export async function searchRepos(query, perPage = 5) {
     .slice(0, perPage);
 }
 
+const DESC_LIMIT = 120;
+
+/* One-line, table-safe description. Whitespace (including newlines and
+ * tabs) collapses to single spaces, pipes are escaped so the Markdown
+ * table cannot break, and a cut description ends with an ellipsis
+ * instead of stopping mid-word with no sign it was truncated. */
+export function cleanDescription(description) {
+  const text = String(description || "").replace(/\s+/g, " ").trim();
+  const cut = text.length > DESC_LIMIT
+    ? `${text.slice(0, DESC_LIMIT - 1).trimEnd()}…`
+    : text;
+  return cut.replace(/\|/g, "\\|");
+}
+
 export function repoRow(r) {
-  const desc = (r.description || "").replace(/\|/g, "\\|").replace(/\n/g, " ").slice(0, 120);
-  return `| [${r.full_name}](${r.html_url}) | ${r.language || "-"} | ⭐ ${r.stars} | ${desc} |`;
+  return `| [${r.full_name}](${r.html_url}) | ${r.language || "-"} | ⭐ ${r.stars} | ${cleanDescription(r.description)} |`;
 }
 
 export function section(title, repos) {
