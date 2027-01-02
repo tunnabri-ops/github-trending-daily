@@ -3,18 +3,18 @@
 A daily archive of GitHub's most-starred **new** repositories — updated automatically every morning (08:00 Dhaka) by a GitHub Action. No token, no server, no cost.
 
 <!-- TRENDING:START -->
-## Today (2027-01-01)
+## Today (2027-01-02)
 
-1. [destacalestari56/wan-motion-review](https://github.com/destacalestari56/wan-motion-review) — ⭐ 996
-2. [indahcajames65/wan-video-cost-comparison](https://github.com/indahcajames65/wan-video-cost-comparison) — ⭐ 863 (HTML)
-3. [DavidBellamy/claude-sift-beacon-evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence) — ⭐ 551
-4. [yasirnoori/unslop-dashboard](https://github.com/yasirnoori/unslop-dashboard) — ⭐ 400 (CSS)
-5. [KinGao294/voicedive](https://github.com/KinGao294/voicedive) — ⭐ 364 (Swift)
-6. [ogentoai/bloodstat](https://github.com/ogentoai/bloodstat) — ⭐ 287 (JavaScript)
-7. [di404/lvdou-tts](https://github.com/di404/lvdou-tts) — ⭐ 280 (Python)
-8. [Clementine5555/GTA-6-PC](https://github.com/Clementine5555/GTA-6-PC) — ⭐ 227
-9. [achimala/superdream](https://github.com/achimala/superdream) — ⭐ 216 (Swift)
-10. [52Lxcloud/luci-theme-lxinwrt](https://github.com/52Lxcloud/luci-theme-lxinwrt) — ⭐ 213 (JavaScript)
+1. [Momentumicompact/Lossless-Scaling-Desktop](https://github.com/Momentumicompact/Lossless-Scaling-Desktop) — ⭐ 1150 (HTML)
+2. [achimala/superdream](https://github.com/achimala/superdream) — ⭐ 1023 (Swift)
+3. [koalabrezo/ValEngine](https://github.com/koalabrezo/ValEngine) — ⭐ 1019 (C++)
+4. [anomalyco/blood-sound](https://github.com/anomalyco/blood-sound) — ⭐ 411 (C)
+5. [7shdcd77cb-ship-it/awesome-free-ai-apis](https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis) — ⭐ 383 (Python)
+6. [Khizarshah01/cloche](https://github.com/Khizarshah01/cloche) — ⭐ 354 (Swift)
+7. [hyp3rclaw/crayon-humans](https://github.com/hyp3rclaw/crayon-humans) — ⭐ 310 (JavaScript)
+8. [wenfengwang/paddock](https://github.com/wenfengwang/paddock) — ⭐ 227 (Go)
+9. [marinaeconomiccollar/R0b-r-n-cheat](https://github.com/marinaeconomiccollar/R0b-r-n-cheat) — ⭐ 195
+10. [poteto/grok-5-aaa-experiments](https://github.com/poteto/grok-5-aaa-experiments) — ⭐ 195 (JavaScript)
 
 <!-- TRENDING:END -->
 
